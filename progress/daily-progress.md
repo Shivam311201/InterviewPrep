@@ -1,6 +1,7 @@
 # Day-by-day progress
 
-**Reconciled:** 1 November 2026. **Active unit:** Day 4; first generics exercise unanswered.
+**Reconciled:** 23 November 2026. **Active SWE unit:** Day 4; generic boxing
+exercise unanswered. **Active book unit:** OSTEP Chapter 3.
 
 Study days are curriculum positions, not calendar dates. All 112 positions are
 listed; every seventh day is rest/light recall. Future rows are not started even
@@ -11,12 +12,20 @@ Use [current state](current-state.md), [revision queue](revision-queue.md),
 [daily syllabus](../study-plan/16-week-daily-schedule.md), and `daily-state.json`.
 Update the matching row and JSON entry after every session; retain evidence and gaps.
 
+## Separate alternating OS-book track
+
+This track does not advance the 112-day schedule by itself. OSTEP Chapters 1–2
+and Semaphores Chapters 1–2 were read/taught and marked introduced on
+22–23 November 2026. They have no independent assessment, implementation, or
+delayed-recall evidence yet. Continue with OSTEP Chapter 3, then Semaphores
+Chapter 3. See the [session record](../sessions/2026-11-22-to-23-os-books-chapters-1-2.md).
+
 | Week | Day | Syllabus | Session | Theory / practice / assessment | Mastery | Evidence |
 |---:|---:|---|---|---|---|---|
 | 1 | 1 | C# execution and language foundations | completed | partial / not verified / completed | developing | [record](../sessions/2026-10-25-csharp-day1-day2-assessment.md) |
 | 1 | 2 | Value/reference semantics and parameter passing | completed | partial / partial / completed | developing | [record](../sessions/2026-10-25-csharp-day1-day2-assessment.md) |
 | 1 | 3 | C# object model and OOP depth | completed | complete / partial / completed | developing | [record](../sessions/2026-10-29-to-31-csharp-day3.md); [record](../progress/scorecard.md) |
-| 1 | 4 | Generics, delegates, events, exceptions, collections, LINQ | in progress | partial / not started / not started | not assessed | [record](../sessions/2026-11-01-csharp-day4.md) |
+| 1 | 4 | Generics, delegates, events, exceptions, collections, LINQ | in progress | partial (constraints introduced) / not started / not started | not assessed | [record](../sessions/2026-11-01-csharp-day4.md) |
 | 1 | 5 | Managed memory, GC, and resource-lifetime consolidation | not started | not started / not started / not started | not assessed | — |
 | 1 | 6 | Week 1 assessment and consolidation | not started | not started / not started / not started | not assessed | — |
 | 1 | 7 | Rest | not started | not applicable / not applicable / not applicable | not applicable | — |

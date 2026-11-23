@@ -40,6 +40,30 @@ subsequently authorized this migration's publication and ongoing study-state
 check-ins for InterviewPrep on 1 November 2026. Validate, commit, push, and verify
 remote results after each session; surface failures rather than claiming success.
 
+### Follow-up learning — 1 and 22–23 November 2026
+
+The learner completed the original Day 4 `Box<T>` exchange and continued through
+generic invariance, common constraints, `Factory<T>`, interface constraints, and
+type inference. Several misconceptions were corrected; no formal score or
+runnable evidence was created. The exact next SWE prompt is the boxing avoided
+by `List<int>` compared with non-generic `ArrayList`.
+
+The learner then began a separate end-to-end alternating book sequence using the
+supplied OSTEP 0.90 and semaphore-book 2.2.2 PDFs. OSTEP Chapters 1–2 and
+Semaphores Chapters 1–2 were read/taught and marked introduced. Follow-up
+questions covered the minimum lost-update result, message-based mutual exclusion,
+the OSTEP CPU and pthread examples, and create/join semantics. No independent
+assessment, implementation, or retention evidence was claimed.
+
+Evidence:
+
+- [Day 4 generics follow-up](sessions/2026-11-01-csharp-day4.md)
+- [OSTEP/Semaphores Chapters 1–2](sessions/2026-11-22-to-23-os-books-chapters-1-2.md)
+- [Book ledger](study-plan/book-coverage.csv)
+
+Next book unit: OSTEP Chapter 3, followed by Semaphores Chapter 3. The 112-day
+SWE schedule remains on Day 4.
+
 This is a structured record of the lesson's questions, follow-ups, corrections, and concepts. Quiz questions are recorded in `assessments/quizzes/memory-gc-quiz.md`; topic notes are in `notes/csharp-oop/memory-and-gc.md`.
 
 > Transcript fidelity note: Questions and answers that are available verbatim in the conversation are preserved as closely as possible. One earlier long user-pasted Java GC-roots explanation is represented by its subject and the discussion points, rather than reconstructed as a verbatim quote.

@@ -1,7 +1,7 @@
 # Progress Scorecard — C# OOP and Memory
 
-> **Continuation reconciled 1 November 2026:** Active study unit is Day 4, with
-> its first generics exercise unanswered. Day 1/2 study sessions are closed by
+> **Continuation reconciled 23 November 2026:** Active SWE unit is Day 4, with
+> its generic boxing exercise unanswered. Day 1/2 study sessions are closed by
 > later chat agreement, but their mastery/artifact gaps remain. Historical
 > “resume first” instructions below do not block the new syllabus. See
 > [current state](current-state.md), [daily progress](daily-progress.md), and
@@ -122,15 +122,23 @@ Correction: the previous chat response mistakenly stated 24.5/30. The itemized s
 ### Next session
 Short targeted revision on items 1–3, then continue to Day 4. Avoid repeating the full Day 3 syllabus.
 
-## Day 4 — started 1 November 2026
+## Day 4 — started and followed up 1 November 2026
 
 - Generic classes, type safety versus `object`, boxing motivation, generic methods,
-  and type inference were introduced.
-- First `Box<int>` versus `Box<string>` exercise is unanswered; **no Day 4 mastery
-  score is assigned**.
-- Constraints, CLR internals, delegates, events, exceptions, collections, LINQ,
+  type inference, constructed types, invariance, and constraints were introduced.
+- The learner correctly rejected assigning a string to `Box<int>` but initially
+  said `Box<int>` and `Box<string>` were the same runtime type; correction supplied.
+- The learner correctly rejected assigning `Box<int>` to `Box<string>`.
+- Constraint checks exposed gaps: `string` is a reference type; `int` satisfies
+  `struct` and `new()`; `string` does not satisfy `new()`; `int?` does not satisfy
+  `struct`. The learner correctly handled `int?` after correction.
+- The learner correctly concluded a `Factory<User>` creates a new `User`, and
+  correctly handled `Max<int>(4, 7)` and mixed `int`/`string` type inference.
+- The `List<int>` versus non-generic `ArrayList` boxing question is unanswered;
+  **no Day 4 mastery score is assigned**.
+- CLR internals, delegates, events, exceptions, collections, LINQ,
   executable component/tests, and mixed assessment remain pending.
-- Resume the exact prompt in [current state](current-state.md), then rotate Day 3
+- Resume the exact boxing prompt in [current state](current-state.md), then rotate Day 3
   and Day 1/2 weaknesses through bounded recall.
 - Historical explicit-interface feedback needs care: interface calls are individually
   valid, but a complete snippet containing invalid `n.Send()` does not compile or

@@ -1,6 +1,6 @@
 # Revision queue
 
-**Reconciled:** 1 November 2026. Dates below are recall targets, not proof that a
+**Reconciled:** 23 November 2026. Dates below are recall targets, not proof that a
 review happened. Past targets without a linked result are pending verification.
 A correct short answer needs a follow-up explanation before closing a gap.
 
@@ -18,6 +18,8 @@ Preserve old scorecard evidence and add a dated outcome after each actual attemp
 | R7 | Debug integer division; explain compile-time overload choice, `var` versus `dynamic`, and practical execution stages | Medium | Day 1 assessment, 25 Oct, corrections recorded | 26 Oct, 27 Oct, 29 Oct, 2 Nov, 9 Nov, 25 Nov 2026 | Earlier targets pending verification; next target 2 Nov |
 | R8 | Trace boxing copies and exact-type unboxing before numeric conversion; produce annotated examples | High | Day 2 assessment, 25 Oct, integrated trace corrected to `5,3,3` | 26 Oct, 27 Oct, 29 Oct, 2 Nov, 9 Nov, 25 Nov 2026 | Earlier targets pending verification; next target 2 Nov |
 | R9 | Older-to-younger references, write barriers/card tables; disposal versus GC; managed heap versus process memory | Medium | Existing memory/GC notes and provisional scorecard | Set new targets after an actual Day 5 recall attempt; original per-topic learning dates not reconstructed here | Retained; not newly reassessed |
+| R10 | Distinguish constructed generic types; apply `class`, `struct`, `new()`, and interface constraints; explain `List<int>` boxing avoidance | High | Day 4 follow-up, 1 Nov; several corrections and final boxing prompt unanswered | 2 Nov, 3 Nov, 5 Nov, 9 Nov, 16 Nov, 2 Dec 2026 | Earlier targets missed; next target 2 Dec |
+| R11 | OS book Chapters 1–2: virtualization/resource management, races/atomicity, semaphore wait/signal, and message ordering | Medium | 22–23 Nov book session; explanations and answered quizzes, no independent learner assessment | 24 Nov, 25 Nov, 27 Nov, 1 Dec, 8 Dec, 24 Dec 2026 | Introduced; independent recall not yet attempted |
 
 ## Review result format
 

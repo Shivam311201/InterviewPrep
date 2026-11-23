@@ -1,6 +1,6 @@
 id,book,section,topic,owner_units,stage,assessment_family,status,evidence
-OS01,OSTEP-0.90,1,Book framing and system trade-offs,29,core,OS,planned,
-OS02,OSTEP-0.90,2,CPU memory concurrency persistence and OS goals,29,core,OS,planned,
+OS01,OSTEP-0.90,1,Book framing and system trade-offs,29,core,OS,introduced,sessions/2026-11-22-to-23-os-books-chapters-1-2.md
+OS02,OSTEP-0.90,2,CPU memory concurrency persistence and OS goals,29,core,OS,introduced,sessions/2026-11-22-to-23-os-books-chapters-1-2.md
 OS03,OSTEP-0.90,3,Virtualization framing,29,core,OS,planned,
 OS04,OSTEP-0.90,4,Process abstraction creation states and bookkeeping,12;29,core,OS,planned,
 OS05,OSTEP-0.90,5,Process APIs fork wait exec and errors,29,core,OS,planned,
@@ -49,14 +49,14 @@ OS47,OSTEP-0.90,47,Communication reliability abstractions and RPC,50;51,core,HLD
 OS48,OSTEP-0.90,48,NFSv2 stateless recovery caching and consistency case study,BX-OS-3,extension,HLD,planned,
 OS49,OSTEP-0.90,49,AFS caching callbacks scaling and crash recovery case study,BX-OS-3,extension,HLD,planned,
 OS50,OSTEP-0.90,50,Distribution synthesis,55,core,HLD,planned,
-S01,Semaphores-2.2.2,1.1,Synchronization foundations,18,core,OS,planned,
-S02,Semaphores-2.2.2,1.2,Execution and interleaving model,18,core,OS,planned,
-S03,Semaphores-2.2.2,1.3,Message ordering and serialization,32,core,OS,planned,
-S04,Semaphores-2.2.2,1.4,Nondeterministic execution,18,core,OS,planned,
-S05,Semaphores-2.2.2,1.5,Shared writes updates and message-based exclusion,18;32,core,OS,planned,
-S06,Semaphores-2.2.2,2.1,Semaphore model and blocking,32,core,OS,planned,
-S07,Semaphores-2.2.2,2.2,Semaphore notation and API mapping,32,core,OS,planned,
-S08,Semaphores-2.2.2,2.3,Why semaphore composition is useful,32,core,OS,planned,
+S01,Semaphores-2.2.2,1.1,Synchronization foundations,18,core,OS,introduced,sessions/2026-11-22-to-23-os-books-chapters-1-2.md
+S02,Semaphores-2.2.2,1.2,Execution and interleaving model,18,core,OS,introduced,sessions/2026-11-22-to-23-os-books-chapters-1-2.md
+S03,Semaphores-2.2.2,1.3,Message ordering and serialization,32,core,OS,introduced,sessions/2026-11-22-to-23-os-books-chapters-1-2.md
+S04,Semaphores-2.2.2,1.4,Nondeterministic execution,18,core,OS,introduced,sessions/2026-11-22-to-23-os-books-chapters-1-2.md
+S05,Semaphores-2.2.2,1.5,Shared writes updates and message-based exclusion,18;32,core,OS,introduced,sessions/2026-11-22-to-23-os-books-chapters-1-2.md
+S06,Semaphores-2.2.2,2.1,Semaphore model and blocking,32,core,OS,introduced,sessions/2026-11-22-to-23-os-books-chapters-1-2.md
+S07,Semaphores-2.2.2,2.2,Semaphore notation and API mapping,32,core,OS,introduced,sessions/2026-11-22-to-23-os-books-chapters-1-2.md
+S08,Semaphores-2.2.2,2.3,Why semaphore composition is useful,32,core,OS,introduced,sessions/2026-11-22-to-23-os-books-chapters-1-2.md
 S09,Semaphores-2.2.2,3.1,Signaling and ordering,32,core,OS,planned,
 S10,Semaphores-2.2.2,3.2,Sync simulator usage and independent predictions,BX-SYNC-1,extension,OS,planned,
 S11,Semaphores-2.2.2,3.3,Rendezvous and deadlock counterexample,32,core,OS,planned,

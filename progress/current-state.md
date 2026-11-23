@@ -1,39 +1,50 @@
 # Current preparation state
 
-**Reconciled:** 1 November 2026, from the active thread of the shared ChatGPT
-conversation and repository baseline `864ce0e9b2298f92ee803111e1518a43f891242f`.
+**Reconciled:** 23 November 2026, from the active thread of the shared ChatGPT
+conversation, the follow-up CLI study sessions, and repository baseline
+`864ce0e9b2298f92ee803111e1518a43f891242f`.
 The migration was prepared locally. On 1 November 2026, the learner authorized
 committing/pushing it and ongoing study-state check-ins for this repository.
 Use the Git history and verified remote branch to establish publication status.
 
-## Resume here: Day 4, generics
+## Resume here: two active tracks
+
+### SWE Day 4, generics
 
 The last lesson introduced reusable generic classes, `Storage<T>`, type safety
-versus `object`, value-type boxing, generic methods, and type inference.
-**No learner answer to its first exercise exists after that prompt in the active
-shared thread.** Constraints and CLR internals were explicitly left for afterward.
+versus `object`, value-type boxing, generic methods, type inference, constructed
+type identity, invariance, and common constraints. The learner completed the
+original `Box<T>` exchange and several constraint checks on 1 November.
 
-Ask this prompt without showing its answer:
+The exact next unanswered prompt is:
 
 ```csharp
-public class Box<T>
-{
-    public T Value { get; set; }
-}
-
-Box<int> first = new Box<int>();
-Box<string> second = new Box<string>();
-
-first.Value = 10;
-second.Value = "Hello";
+List<int> values = new List<int>();
+values.Add(42);
 ```
 
-> Are `Box<int>` and `Box<string>` the same type at runtime, or different types?
-> What happens if we try `first.Value = "Hello";`? Explain why.
+> Compared with storing `42` in a non-generic `ArrayList`, what
+> allocation/conversion does `List<int>` avoid?
 
-Grade the attempt on the existing 0–3 narrow-topic scale, then continue generic
-constraints and internals. The example is a historical teaching snippet, not a
-verified project; discuss nullable initialization when turning it into runnable code.
+Then finish CLR generic behavior before delegates/events. No formal Day 4 score
+has been assigned; the follow-up exposed gaps in constructed type identity and
+the exact meaning of `class`, `struct`, and `new()` constraints.
+
+### Alternating OS books
+
+The learner requested an end-to-end alternating sequence using the supplied
+OSTEP 0.90 and *The Little Book of Semaphores* 2.2.2 PDFs.
+
+| Sequence | Chapter | Evidence status |
+|---:|---|---|
+| 1 | OSTEP 1 — A Dialogue on the Book | Read/taught; introduced |
+| 2 | Semaphores 1 — Introduction | Read/taught; introduced; follow-ups on the minimum concurrent increment and message exclusion |
+| 3 | OSTEP 2 — Introduction to Operating Systems | Read/taught; introduced; C examples and pthread create/join discussed |
+| 4 | Semaphores 2 — Semaphores | Read/taught; introduced |
+
+These chapters were not independently assessed, implemented, or retained.
+**Next book unit:** OSTEP Chapter 3, *A Dialogue on Virtualization*. Continue
+alternating with Semaphores Chapter 3 afterward.
 
 ## Progress without false completion
 
@@ -42,7 +53,7 @@ verified project; discuss nullable initialization when turning it into runnable 
 | 1 — C# foundations | Completed study session | Theory partial; runnable deliverable unverified; main assessment session completed | Developing; practical execution explanation, integer division, overload choice, `var`/`dynamic` remain |
 | 2 — Value/reference semantics | Completed study session | Theory partial; annotated traces/table unfinished; main assessment session completed | Developing; nullable values, `in`, boxing/unboxing remain |
 | 3 — C# object model and OOP | Completed study session | Theory complete for the chat syllabus; practice partial; 10-question assessment completed | Developing; **22.5/30 (75%)**, not the chat's erroneous 24.5/30 |
-| 4 — Generics through LINQ | In progress | Generics introduction only; exercise unanswered; practice/assessment not started | Not assessed for Day 4 |
+| 4 — Generics through LINQ | In progress | Generics and common constraints introduced; boxing question unanswered; practice/assessment not started | Not assessed for Day 4 |
 | 5–112 | Not started; every seventh day is rest | Historical GC/OS evidence will inform recall, not automatically complete future days | Not assessed |
 
 Day 1/2 study sessions were closed in the chat after the learner explicitly asked
@@ -63,8 +74,10 @@ recall instead of restarting their entire assessment.
   test suite have not been verified. Carry this into the Day 4 component exercise.
 - **Day 3 original scheduled outputs:** C# examples/object graph/process-at-a-glance
   artifacts are not verified. Close these in the Day 6 consolidation checkpoint.
-- **Day 4 remaining:** constraints, CLR generic behavior, delegates, events,
+- **Day 4 remaining:** boxing answer, CLR generic behavior, delegates, events,
   exceptions, collections, LINQ/iteration, component implementation/tests, assessment.
+- **OS books:** OSTEP 1–2 and Semaphores 1–2 are introduced only. OSTEP 3 is
+  next; no implementation, independent assessment, or delayed-recall evidence exists.
 - **Earlier GC/OS:** preserve existing notes and quiz evidence; avoid reteaching
   everything or counting introductions as completion of the dedicated OS weeks.
 
@@ -93,7 +106,8 @@ answers and advances no day or mastery status. Full-book extensions remain expli
 
 - [Day 1/2 assessment](../sessions/2026-10-25-csharp-day1-day2-assessment.md)
 - [Day 3 history and corrected assessment](../sessions/2026-10-29-to-31-csharp-day3.md)
-- [Day 4 introduction and unanswered exercise](../sessions/2026-11-01-csharp-day4.md)
+- [Day 4 introduction and generics follow-up](../sessions/2026-11-01-csharp-day4.md)
+- [OSTEP/Semaphores Chapters 1–2](../sessions/2026-11-22-to-23-os-books-chapters-1-2.md)
 - [Topic scorecard](scorecard.md), [dated recall](revision-queue.md),
   [all daily states](daily-progress.md), and `daily-state.json`.
 

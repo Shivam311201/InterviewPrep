@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-01",
+  "updated_on": "2026-11-23",
   "timezone": "+05:30",
   "baseline_commit": "864ce0e9b2298f92ee803111e1518a43f891242f",
   "source_chat": "https://chatgpt.com/share/6ae715c6-f104-83ee-ab7a-34752f6464fd",
@@ -21,11 +21,42 @@
   },
   "next_prompt": {
     "day": 4,
-    "topic": "Generic type identity and compile-time type safety",
+    "topic": "Generic value-type storage and boxing",
     "status": "awaiting_learner_answer",
-    "prompt": "Are Box<int> and Box<string> the same type at runtime, or different types? What happens if first.Value = \"Hello\"; is attempted? Explain why.",
+    "prompt": "Compared with storing an int in a non-generic ArrayList, what allocation/conversion does List<int> avoid?",
     "evidence": "sessions/2026-11-01-csharp-day4.md",
-    "source_message": "b7869a72-4098-4484-a741-eb95cbdd3552"
+    "source_message": "cli-2026-11-01-generics-follow-up"
+  },
+  "book_track": {
+    "updated_on": "2026-11-23",
+    "sequence": "Alternate one OSTEP chapter with one Little Book of Semaphores chapter; after the shorter semaphore book ends, continue OSTEP.",
+    "assessment_mode": "Include quizzes with answers; learner signals chapter completion by saying done.",
+    "active_book": "OSTEP-0.90",
+    "next_chapter": "3",
+    "next_topic": "A Dialogue on Virtualization",
+    "evidence": "sessions/2026-11-22-to-23-os-books-chapters-1-2.md",
+    "completed_reading": [
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "1",
+        "status": "introduced"
+      },
+      {
+        "book": "Semaphores-2.2.2",
+        "chapter": "1",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "2",
+        "status": "introduced"
+      },
+      {
+        "book": "Semaphores-2.2.2",
+        "chapter": "2",
+        "status": "introduced"
+      }
+    ]
   },
   "session_closure_policy": "Advance the syllabus with bounded recall; completed study sessions do not imply full mastery or verified artifacts.",
   "days": [
@@ -125,8 +156,8 @@
         "sessions/2026-11-01-csharp-day4.md"
       ],
       "remaining": [
-        "Unanswered Box<T> exercise",
-        "Generic constraints and CLR internals",
+        "Unanswered List<int> versus ArrayList boxing exercise",
+        "CLR generic internals",
         "Delegates and events",
         "Exceptions",
         "Collections",
