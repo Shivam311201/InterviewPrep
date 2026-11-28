@@ -693,3 +693,20 @@ competitors prevents circular deadlock while preserving concurrency.
 The code was written by the instructor but not compiled in the repository or
 independently implemented by the learner. The learner marked Chapter 31 done
 on 29 November 2026.
+
+## Chapter 32 — Common Concurrency Problems
+
+**Status:** read/taught; introduced. No independent implementation, formal
+assessment, compiled program, or delayed-retention result exists.
+
+Covered non-deadlock atomicity and order violations; condition-variable
+ordering; deadlock cycles; mutual exclusion, hold-and-wait, no preemption, and
+circular wait; global lock ordering; C++ `std::scoped_lock` for multiple
+mutexes; try-lock and retry trade-offs; and the distinctions among deadlock,
+livelock, and starvation. Practical guidance included short critical sections,
+consistent lock ordering, and avoiding slow or external calls while holding a
+mutex.
+
+The code and answered review were instructor-provided and were not compiled or
+independently explained by the learner. The learner marked Chapter 32 done on
+29 November 2026.
