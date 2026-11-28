@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-28",
+  "updated_on": "2026-11-29",
   "timezone": "+05:30",
   "baseline_commit": "864ce0e9b2298f92ee803111e1518a43f891242f",
   "source_chat": "https://chatgpt.com/share/6ae715c6-f104-83ee-ab7a-34752f6464fd",
@@ -28,14 +28,14 @@
     "source_message": "cli-2026-11-01-generics-follow-up"
   },
   "book_track": {
-    "updated_on": "2026-11-28",
+    "updated_on": "2026-11-29",
     "sequence": "Finish OSTEP Chapters 1-50 in order, then resume Little Book of Semaphores from Chapter 3.",
     "assessment_mode": "Include quizzes with answers; learner signals chapter completion by saying done.",
     "active_book": "OSTEP-0.90",
-    "next_chapter": "31",
-    "next_topic": "Semaphores",
+    "next_chapter": "32",
+    "next_topic": "Common Concurrency Problems",
     "current_status": "in_progress",
-    "following_unit": "OSTEP-0.90 Chapter 32 - Common Concurrency Problems",
+    "following_unit": "OSTEP-0.90 Chapter 33 - Event-based Concurrency",
     "paused_unit": "Semaphores-2.2.2 Chapter 3 - resume at mutex and multiplex",
     "evidence": "sessions/2026-11-24-ostep-chapters-3-plus.md",
     "completed_reading": [
@@ -199,6 +199,11 @@
       {
         "book": "OSTEP-0.90",
         "chapter": "30",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "31",
         "status": "introduced"
       }
     ]

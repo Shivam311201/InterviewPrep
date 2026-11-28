@@ -669,3 +669,27 @@ shared state under the mutex before notifying.
 The code and answered review were instructor-provided and were not compiled or
 independently explained by the learner. The learner marked Chapter 30 done on
 28 November 2026.
+
+## Chapter 31 — Semaphores
+
+**Status:** read/taught; introduced. No independent implementation, formal
+assessment, compiled program, or delayed-retention result exists.
+
+Covered binary and counting semaphore semantics in C++20, zero-initialized
+ordering, multiplex capacity limits, bounded-buffer `emptySlots`/`fullSlots`
+coordination with a separate queue mutex, lock-order deadlock, readers-writers,
+and dining philosophers. Standalone instructor-provided code covered ordering,
+a three-permit multiplex, a bounded queue, readers-writers, and a deadlock-free
+five-philosopher solution using a four-permit room semaphore.
+
+Follow-ups simplified the readers-writers example with `std::shared_mutex`,
+explained `std::shared_lock`, then implemented writer-preference readers-writers
+coordination manually with a condition variable. Clarifications distinguished
+waiting writers from an active writer, identified the dining example's output
+mutex as console-only, distinguished binary fork semaphores from the
+four-permit room semaphore, and proved why limiting five philosophers to four
+competitors prevents circular deadlock while preserving concurrency.
+
+The code was written by the instructor but not compiled in the repository or
+independently implemented by the learner. The learner marked Chapter 31 done
+on 29 November 2026.

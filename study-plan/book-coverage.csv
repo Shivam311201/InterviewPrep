@@ -29,7 +29,7 @@ OS27,OSTEP-0.90,27,Thread creation join locks condition APIs and execution,32,co
 OS28,OSTEP-0.90,28,Lock construction atomic primitives spinning queues and fairness,32,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
 OS29,OSTEP-0.90,29,Concurrent counters lists queues and hash tables,18;32;66,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
 OS30,OSTEP-0.90,30,Condition predicates producer-consumer and covering conditions,32,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
-OS31,OSTEP-0.90,31,Semaphores bounded buffers readers-writers and philosophers,32;66,core,OS,planned,
+OS31,OSTEP-0.90,31,Semaphores bounded buffers readers-writers and philosophers,32;66,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
 OS32,OSTEP-0.90,32,Atomicity order and deadlock bug classes,32;107,core,OS,planned,
 OS33,OSTEP-0.90,33,Event loops select poll blocking calls and async state,23;33;66,core,OS,planned,
 OS34,OSTEP-0.90,34,Concurrency synthesis,34,core,OS,planned,

@@ -1,6 +1,6 @@
 # Current preparation state
 
-**Reconciled:** 26 November 2026, from the active thread of the shared ChatGPT
+**Reconciled:** 29 November 2026, from the active thread of the shared ChatGPT
 conversation, the follow-up CLI study sessions, and repository baseline
 `864ce0e9b2298f92ee803111e1518a43f891242f`.
 The migration was prepared locally. On 1 November 2026, the learner authorized
@@ -45,10 +45,10 @@ semaphore book.
 | 4 | Semaphores 2 — Semaphores | Read/taught; introduced |
 
 These chapters were not independently assessed, implemented, or retained.
-OSTEP Chapters 3–10 and 13–30 have been introduced; Chapter 13 also has a
+OSTEP Chapters 3–10 and 13–31 have been introduced; Chapter 13 also has a
 completed detailed revisit. The learner separately reported Chapters 11–12
-complete without a recorded lesson or assessment. OSTEP Chapter 31,
-*Semaphores*, is active. Continue Chapters 31–50 in order,
+complete without a recorded lesson or assessment. OSTEP Chapter 32, *Common
+Concurrency Problems*, is active. Continue Chapters 32–50 in order,
 then resume *The Little Book of
 Semaphores* Chapter 3 at mutex/multiplex; signaling and rendezvous were already
 taught.
@@ -83,7 +83,7 @@ recall instead of restarting their entire assessment.
   artifacts are not verified. Close these in the Day 6 consolidation checkpoint.
 - **Day 4 remaining:** boxing answer, CLR generic behavior, delegates, events,
   exceptions, collections, LINQ/iteration, component implementation/tests, assessment.
-- **OS books:** OSTEP 1–30 and Semaphores 1–2 are introduced only; OSTEP 31 is
+- **OS books:** OSTEP 1–31 and Semaphores 1–2 are introduced only; OSTEP 32 is
   active. Finish OSTEP first. Additional multilevel page-table and TLB
   translation problems were reviewed with supplied solutions; this was not an
   independent assessment. Semaphores Chapter 3 is paused after

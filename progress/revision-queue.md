@@ -1,6 +1,6 @@
 # Revision queue
 
-**Reconciled:** 28 November 2026. Dates below are recall targets, not proof that a
+**Reconciled:** 29 November 2026. Dates below are recall targets, not proof that a
 review happened. Past targets without a linked result are pending verification.
 A correct short answer needs a follow-up explanation before closing a gap.
 
@@ -27,6 +27,7 @@ Preserve old scorecard evidence and add a dated outcome after each actual attemp
 | R16 | Explain why check-then-set is not atomic; compare test-and-set spinning, yielding, sleeping locks, and queue-based fairness | Medium | 28 Nov Chapter 28; C++-first explanation and answered review, no independent assessment | 29 Nov, 30 Nov, 2 Dec, 6 Dec, 13 Dec, 29 Dec 2026 | Introduced; independent recall not yet attempted |
 | R17 | Compare coarse and fine-grained locking for counters, linked lists, queues, and per-bucket hash tables; explain correctness and scalability trade-offs | Medium | 28 Nov Chapter 29; C++-first explanation and answered review, no independent assessment | 29 Nov, 30 Nov, 2 Dec, 6 Dec, 13 Dec, 29 Dec 2026 | Introduced; independent recall not yet attempted |
 | R18 | Trace a C++ bounded queue using `notEmpty` and `notFull`; explain predicates, Mesa semantics, `unique_lock`, and `notify_one` versus `notify_all` | High | 28 Nov Chapter 30; C++-first explanation and answered review, no independent assessment | 29 Nov, 30 Nov, 2 Dec, 6 Dec, 13 Dec, 29 Dec 2026 | Introduced; independent recall not yet attempted |
+| R19 | Implement and compare C++20 binary/counting semaphore patterns: ordering, multiplex, bounded buffer, readers-writers, and deadlock-free dining philosophers | High | 28–29 Nov Chapter 31; supplied code and multiple follow-up clarifications, no compiled or independent result | 30 Nov, 1 Dec, 3 Dec, 7 Dec, 14 Dec, 30 Dec 2026 | Introduced with clarification; independent implementation pending |
 
 ## Review result format
 
