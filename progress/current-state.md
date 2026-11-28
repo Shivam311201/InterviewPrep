@@ -45,10 +45,10 @@ semaphore book.
 | 4 | Semaphores 2 — Semaphores | Read/taught; introduced |
 
 These chapters were not independently assessed, implemented, or retained.
-OSTEP Chapters 3–10 and 13–24 have been introduced; Chapter 13 also has a
+OSTEP Chapters 3–10 and 13–25 have been introduced; Chapter 13 also has a
 completed detailed revisit. The learner separately reported Chapters 11–12
-complete without a recorded lesson or assessment. OSTEP Chapter 25, *A Dialogue
-on Concurrency*, is active. Continue Chapters 25–50 in order,
+complete without a recorded lesson or assessment. OSTEP Chapter 26,
+*Concurrency: An Introduction*, is active. Continue Chapters 26–50 in order,
 then resume *The Little Book of
 Semaphores* Chapter 3 at mutex/multiplex; signaling and rendezvous were already
 taught.
@@ -83,7 +83,7 @@ recall instead of restarting their entire assessment.
   artifacts are not verified. Close these in the Day 6 consolidation checkpoint.
 - **Day 4 remaining:** boxing answer, CLR generic behavior, delegates, events,
   exceptions, collections, LINQ/iteration, component implementation/tests, assessment.
-- **OS books:** OSTEP 1–24 and Semaphores 1–2 are introduced only; OSTEP 25 is
+- **OS books:** OSTEP 1–25 and Semaphores 1–2 are introduced only; OSTEP 26 is
   active. Finish OSTEP first. Additional multilevel page-table and TLB
   translation problems were reviewed with supplied solutions; this was not an
   independent assessment. Semaphores Chapter 3 is paused after

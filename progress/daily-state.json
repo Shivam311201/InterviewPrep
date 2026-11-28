@@ -32,10 +32,10 @@
     "sequence": "Finish OSTEP Chapters 1-50 in order, then resume Little Book of Semaphores from Chapter 3.",
     "assessment_mode": "Include quizzes with answers; learner signals chapter completion by saying done.",
     "active_book": "OSTEP-0.90",
-    "next_chapter": "25",
-    "next_topic": "A Dialogue on Concurrency",
+    "next_chapter": "26",
+    "next_topic": "Concurrency: An Introduction",
     "current_status": "in_progress",
-    "following_unit": "OSTEP-0.90 Chapter 26 - Concurrency: An Introduction",
+    "following_unit": "OSTEP-0.90 Chapter 27 - Interlude: Thread API",
     "paused_unit": "Semaphores-2.2.2 Chapter 3 - resume at mutex and multiplex",
     "evidence": "sessions/2026-11-24-ostep-chapters-3-plus.md",
     "completed_reading": [
@@ -169,6 +169,11 @@
       {
         "book": "OSTEP-0.90",
         "chapter": "24",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "25",
         "status": "introduced"
       }
     ]

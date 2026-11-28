@@ -568,3 +568,18 @@ loading into PFN 9, TLB refill, restart, and physical address `0x9004`.
 The worked translation and answered review were instructor-provided and do not
 constitute an independent learner assessment. The learner marked Chapter 24
 done on 28 November 2026.
+
+## Chapter 25 — A Dialogue on Concurrency
+
+**Status:** read/taught; introduced. No independent implementation, formal
+assessment, simulator run, or delayed-retention result exists.
+
+Introduced concurrency through multiple execution sequences, thread-private
+registers/stacks versus shared code/heap/global state, the expansion of
+`counter++` into load/modify/store, lost updates under interleaving, race
+conditions, critical sections, atomicity, mutual exclusion, progress, fairness,
+and synchronization overhead.
+
+The lost-update trace and answered review were instructor-provided and do not
+constitute an independent learner assessment. The learner marked Chapter 25
+done on 28 November 2026.
