@@ -621,3 +621,18 @@ reacquires it, rechecks the predicate, and removes an item.
 The code and answered review were instructor-provided and were not compiled or
 independently explained by the learner. The learner marked Chapter 27 done on
 28 November 2026.
+
+## Chapter 28 — Locks
+
+**Status:** read/taught; introduced. No independent implementation, formal
+assessment, compiled program, or delayed-retention result exists.
+
+Explained lock correctness, fairness, and performance in C++-first terms.
+Covered why ordinary Boolean check-then-set is racy; atomic test-and-set through
+`std::atomic_flag`; spinlocks; compare-and-swap; yielding; sleeping locks and
+wait queues; queue-based fairness; and why normal code should prefer
+`std::mutex`, `std::lock_guard`, and `std::unique_lock` over handwritten locks.
+
+The code and answered review were instructor-provided and were not compiled or
+independently explained by the learner. The learner marked Chapter 28 done on
+28 November 2026.

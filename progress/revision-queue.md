@@ -24,6 +24,7 @@ Preserve old scorecard evidence and add a dated outcome after each actual attemp
 | R13 | Translate virtual to physical addresses using VPN/offset and multilevel directory/table fields; distinguish PFN selection from entry indexing | High | 28 Nov Chapter 20 follow-ups and post-Chapter-21 multilevel/TLB problems with supplied solutions | 29 Nov, 30 Nov, 2 Dec, 6 Dec, 13 Dec, 29 Dec 2026 | Instructor-guided practice reviewed; no independent result yet |
 | R14 | Explain thread-private versus shared state, expand a shared increment into load/modify/store, and identify a race and critical section | Medium | 28 Nov Chapters 25–26; explanations and answered reviews, no independent assessment | 29 Nov, 30 Nov, 2 Dec, 6 Dec, 13 Dec, 29 Dec 2026 | Introduced; independent recall not yet attempted |
 | R15 | Trace C++ `std::thread`, `join`, mutex RAII, `lock_guard` versus `unique_lock`, and condition-variable predicate waiting | High | 28 Nov Chapter 27; C++ re-explanation and syntax/consumer follow-ups, no independent assessment | 29 Nov, 30 Nov, 2 Dec, 6 Dec, 13 Dec, 29 Dec 2026 | Introduced with clarification; independent recall not yet attempted |
+| R16 | Explain why check-then-set is not atomic; compare test-and-set spinning, yielding, sleeping locks, and queue-based fairness | Medium | 28 Nov Chapter 28; C++-first explanation and answered review, no independent assessment | 29 Nov, 30 Nov, 2 Dec, 6 Dec, 13 Dec, 29 Dec 2026 | Introduced; independent recall not yet attempted |
 
 ## Review result format
 
