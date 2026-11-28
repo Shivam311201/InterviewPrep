@@ -18,7 +18,7 @@ OS16,OSTEP-0.90,16,Segmentation sharing and fragmentation,31,core,OS,introduced,
 OS17,OSTEP-0.90,17,Free-space splitting coalescing and allocator strategies,31,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
 OS18,OSTEP-0.90,18,Page-table entries layout and translation traces,31,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
 OS19,OSTEP-0.90,19,TLB algorithm locality context-switch and replacement issues,31,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
-OS20,OSTEP-0.90,20,Page sizes multilevel and inverted tables,31,core,OS,planned,
+OS20,OSTEP-0.90,20,Page sizes multilevel and inverted tables,31,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
 OS21,OSTEP-0.90,21,Swap present bits faults replacement and control flow,31,core,OS,planned,
 OS22,OSTEP-0.90,22,OPT FIFO random LRU clock dirty pages and thrashing,31;107,core,OS,planned,
 OS23,OSTEP-0.90,23,VAX memory case study and historical trade-offs,BX-OS-1,extension,OS,planned,

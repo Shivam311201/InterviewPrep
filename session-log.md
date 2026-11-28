@@ -69,7 +69,8 @@ Chapter 13 was introduced and its detailed pass was completed on 28 November;
 Chapters 14–15 were then taught in detail and marked introduced; Chapter 16 is
 also taught in detail and marked introduced; Chapter 17 was taught in detail
 and marked introduced; Chapter 18 was taught in detail and marked introduced;
-Chapter 19 was taught in detail and marked introduced; Chapter 20 is now active.
+Chapter 19 was taught in detail and marked introduced; Chapter 20 was taught in
+detail and marked introduced; Chapter 21 is now active.
 Chapter 5 required follow-up explanations of `exec()`, zombies,
 shell creation, and pipes. Chapter 6 required follow-ups on launching terminal
 programs, return-from-trap, and kernel stacks. Chapter 7 included answered

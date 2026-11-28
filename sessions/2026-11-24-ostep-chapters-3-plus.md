@@ -277,8 +277,22 @@ not constitute an independent learner assessment. The learner marked Chapter
 
 ## Chapter 20 — Paging: Smaller Tables
 
-**Status:** in progress.
+**Status:** read/taught; introduced. No independent implementation, formal
+assessment, simulator run, or delayed-retention result exists.
 
-Continue with page-table size pressure, larger pages, segmentation/paging
-hybrids, multilevel page tables, directory/index decomposition, space/time
-trade-offs, inverted page tables, and alternative hash-based structures.
+Covered page-table size pressure, larger pages, segmentation/paging hybrids,
+multilevel page tables, directory/index decomposition, space/time trade-offs,
+inverted page tables, and hash-based alternatives.
+
+Follow-up explanations focused on a two-level 32-bit translation with 4-KB
+pages and 4-byte entries. The learner preferred binary over hexadecimal and
+needed the roles separated clearly: the PDBR supplies the page-directory base;
+the directory index selects a PDE; the PDE's PFN locates a second-level page
+table; and the table index selects a PTE within it. The worked example used
+directory index 1, table index 3, PDE PFN 5, and PTE PFN 9, producing physical
+address `0x9004`. It also clarified that one PDE covers an existing 4-MB virtual
+range rather than allocating 4 MB of physical memory.
+
+The worked translations and answered review were instructor-provided and do
+not constitute an independent learner assessment. The learner marked Chapter
+20 done on 28 November 2026.

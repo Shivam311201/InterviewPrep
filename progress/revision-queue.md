@@ -1,6 +1,6 @@
 # Revision queue
 
-**Reconciled:** 27 November 2026. Dates below are recall targets, not proof that a
+**Reconciled:** 28 November 2026. Dates below are recall targets, not proof that a
 review happened. Past targets without a linked result are pending verification.
 A correct short answer needs a follow-up explanation before closing a gap.
 
@@ -20,7 +20,7 @@ Preserve old scorecard evidence and add a dated outcome after each actual attemp
 | R9 | Older-to-younger references, write barriers/card tables; disposal versus GC; managed heap versus process memory | Medium | Existing memory/GC notes and provisional scorecard | Set new targets after an actual Day 5 recall attempt; original per-topic learning dates not reconstructed here | Retained; not newly reassessed |
 | R10 | Distinguish constructed generic types; apply `class`, `struct`, `new()`, and interface constraints; explain `List<int>` boxing avoidance | High | Day 4 follow-up, 1 Nov; several corrections and final boxing prompt unanswered | 2 Nov, 3 Nov, 5 Nov, 9 Nov, 16 Nov, 2 Dec 2026 | Earlier targets missed; next target 2 Dec |
 | R11 | OS book Chapters 1–2: virtualization/resource management, races/atomicity, semaphore wait/signal, and message ordering | Medium | 22–23 Nov book session; explanations and answered quizzes, no independent learner assessment | 24 Nov, 25 Nov, 27 Nov, 1 Dec, 8 Dec, 24 Dec 2026 | Introduced; independent recall not yet attempted |
-| R12 | OSTEP Chapters 3–19: process state/APIs, scheduling, address spaces, C memory APIs, paging, and TLBs | Medium | 24–28 Nov book session; Chapters 3–10 and 13–19 explained, Chapters 11–12 learner-reported complete, no independent assessment | 29 Nov, 30 Nov, 2 Dec, 6 Dec, 13 Dec, 29 Dec 2026 | Introduced; independent recall not yet attempted |
+| R12 | OSTEP Chapters 3–20: process state/APIs, scheduling, address spaces, C memory APIs, paging, TLBs, and smaller page tables | Medium | 24–28 Nov book session; Chapters 3–10 and 13–20 explained, Chapters 11–12 learner-reported complete, no independent assessment | 29 Nov, 30 Nov, 2 Dec, 6 Dec, 13 Dec, 29 Dec 2026 | Introduced; independent recall not yet attempted |
 
 ## Review result format
 
