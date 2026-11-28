@@ -599,3 +599,25 @@ need for both mutual exclusion and condition-based waiting.
 The execution traces and answered review were instructor-provided and do not
 constitute an independent learner assessment. The learner marked Chapter 26
 done on 28 November 2026.
+
+## Chapter 27 — Interlude: Thread API
+
+**Status:** read/taught; introduced. No independent implementation, formal
+assessment, compiled program, or delayed-retention result exists.
+
+Introduced thread creation, argument lifetime, joining, return values, mutexes,
+condition variables, atomic release-and-sleep, predicate rechecking, signaling,
+and common API mistakes. At the learner's request, the API was re-explained in
+C++ with `std::thread`, `join()`, `std::ref`, `std::future`, `std::mutex`,
+`std::lock_guard`, `std::unique_lock`, and `std::condition_variable`.
+
+Follow-ups decomposed declarations such as
+`std::lock_guard<std::mutex> guard(counterMutex)` into type, variable, and
+constructor argument; contrasted simple scoped locking with the unlock/relock
+flexibility required by condition variables; and traced a queue consumer that
+waits on `!items.empty()`, atomically sleeps without holding the mutex,
+reacquires it, rechecks the predicate, and removes an item.
+
+The code and answered review were instructor-provided and were not compiled or
+independently explained by the learner. The learner marked Chapter 27 done on
+28 November 2026.

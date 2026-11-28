@@ -25,7 +25,7 @@ OS23,OSTEP-0.90,23,VAX memory case study and historical trade-offs,BX-OS-1,exten
 OS24,OSTEP-0.90,24,Memory virtualization synthesis,34,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
 OS25,OSTEP-0.90,25,Concurrency framing,18,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
 OS26,OSTEP-0.90,26,Thread creation shared state scheduling and atomicity,18;32,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
-OS27,OSTEP-0.90,27,Thread creation join locks condition APIs and execution,32,core,OS,planned,
+OS27,OSTEP-0.90,27,Thread creation join locks condition APIs and execution,32,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
 OS28,OSTEP-0.90,28,Lock construction atomic primitives spinning queues and fairness,32,core,OS,planned,
 OS29,OSTEP-0.90,29,Concurrent counters lists queues and hash tables,18;32;66,core,OS,planned,
 OS30,OSTEP-0.90,30,Condition predicates producer-consumer and covering conditions,32,core,OS,planned,

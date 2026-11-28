@@ -32,10 +32,10 @@
     "sequence": "Finish OSTEP Chapters 1-50 in order, then resume Little Book of Semaphores from Chapter 3.",
     "assessment_mode": "Include quizzes with answers; learner signals chapter completion by saying done.",
     "active_book": "OSTEP-0.90",
-    "next_chapter": "27",
-    "next_topic": "Interlude: Thread API",
+    "next_chapter": "28",
+    "next_topic": "Locks",
     "current_status": "in_progress",
-    "following_unit": "OSTEP-0.90 Chapter 28 - Locks",
+    "following_unit": "OSTEP-0.90 Chapter 29 - Lock-based Concurrent Data Structures",
     "paused_unit": "Semaphores-2.2.2 Chapter 3 - resume at mutex and multiplex",
     "evidence": "sessions/2026-11-24-ostep-chapters-3-plus.md",
     "completed_reading": [
@@ -179,6 +179,11 @@
       {
         "book": "OSTEP-0.90",
         "chapter": "26",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "27",
         "status": "introduced"
       }
     ]
