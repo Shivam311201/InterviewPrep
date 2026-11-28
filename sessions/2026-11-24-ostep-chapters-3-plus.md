@@ -296,3 +296,19 @@ range rather than allocating 4 MB of physical memory.
 The worked translations and answered review were instructor-provided and do
 not constitute an independent learner assessment. The learner marked Chapter
 20 done on 28 November 2026.
+
+## Chapter 21 — Beyond Physical Memory: Mechanisms
+
+**Status:** read/taught; introduced. No independent implementation, formal
+assessment, simulator run, or delayed-retention result exists.
+
+Covered swap space, resident versus non-resident pages, the present bit, page
+faults, trap-and-handler control flow, locating a page on disk, obtaining or
+evicting a physical frame, clean versus dirty victims, PTE/TLB updates,
+instruction restart, and the distinction among TLB misses, page faults,
+protection faults, and invalid accesses.
+
+The answered review was instructor-provided and does not constitute an
+independent learner assessment. The learner marked Chapter 21 done on
+28 November 2026, while explicitly requesting more virtual-to-physical
+address-mapping problems before continuing.
