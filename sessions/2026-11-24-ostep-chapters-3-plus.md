@@ -653,3 +653,19 @@ only after measured contention.
 The code and answered review were instructor-provided and were not compiled or
 independently explained by the learner. The learner marked Chapter 29 done on
 28 November 2026.
+
+## Chapter 30 — Condition Variables
+
+**Status:** read/taught; introduced. No independent implementation, formal
+assessment, compiled program, or delayed-retention result exists.
+
+Built a C++ bounded queue around one mutex and separate `notEmpty`/`notFull`
+condition variables. Covered producer and consumer predicates, `unique_lock`,
+atomic unlock-and-sleep, reacquisition and predicate rechecking, Mesa semantics,
+why notifications do not guarantee the predicate remains true, targeted
+`notify_one()` calls, `notify_all()` and the thundering-herd cost, and changing
+shared state under the mutex before notifying.
+
+The code and answered review were instructor-provided and were not compiled or
+independently explained by the learner. The learner marked Chapter 30 done on
+28 November 2026.

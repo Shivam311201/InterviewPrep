@@ -32,10 +32,10 @@
     "sequence": "Finish OSTEP Chapters 1-50 in order, then resume Little Book of Semaphores from Chapter 3.",
     "assessment_mode": "Include quizzes with answers; learner signals chapter completion by saying done.",
     "active_book": "OSTEP-0.90",
-    "next_chapter": "30",
-    "next_topic": "Condition Variables",
+    "next_chapter": "31",
+    "next_topic": "Semaphores",
     "current_status": "in_progress",
-    "following_unit": "OSTEP-0.90 Chapter 31 - Semaphores",
+    "following_unit": "OSTEP-0.90 Chapter 32 - Common Concurrency Problems",
     "paused_unit": "Semaphores-2.2.2 Chapter 3 - resume at mutex and multiplex",
     "evidence": "sessions/2026-11-24-ostep-chapters-3-plus.md",
     "completed_reading": [
@@ -194,6 +194,11 @@
       {
         "book": "OSTEP-0.90",
         "chapter": "29",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "30",
         "status": "introduced"
       }
     ]

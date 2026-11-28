@@ -26,6 +26,7 @@ Preserve old scorecard evidence and add a dated outcome after each actual attemp
 | R15 | Trace C++ `std::thread`, `join`, mutex RAII, `lock_guard` versus `unique_lock`, and condition-variable predicate waiting | High | 28 Nov Chapter 27; C++ re-explanation and syntax/consumer follow-ups, no independent assessment | 29 Nov, 30 Nov, 2 Dec, 6 Dec, 13 Dec, 29 Dec 2026 | Introduced with clarification; independent recall not yet attempted |
 | R16 | Explain why check-then-set is not atomic; compare test-and-set spinning, yielding, sleeping locks, and queue-based fairness | Medium | 28 Nov Chapter 28; C++-first explanation and answered review, no independent assessment | 29 Nov, 30 Nov, 2 Dec, 6 Dec, 13 Dec, 29 Dec 2026 | Introduced; independent recall not yet attempted |
 | R17 | Compare coarse and fine-grained locking for counters, linked lists, queues, and per-bucket hash tables; explain correctness and scalability trade-offs | Medium | 28 Nov Chapter 29; C++-first explanation and answered review, no independent assessment | 29 Nov, 30 Nov, 2 Dec, 6 Dec, 13 Dec, 29 Dec 2026 | Introduced; independent recall not yet attempted |
+| R18 | Trace a C++ bounded queue using `notEmpty` and `notFull`; explain predicates, Mesa semantics, `unique_lock`, and `notify_one` versus `notify_all` | High | 28 Nov Chapter 30; C++-first explanation and answered review, no independent assessment | 29 Nov, 30 Nov, 2 Dec, 6 Dec, 13 Dec, 29 Dec 2026 | Introduced; independent recall not yet attempted |
 
 ## Review result format
 

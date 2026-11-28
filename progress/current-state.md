@@ -45,10 +45,10 @@ semaphore book.
 | 4 | Semaphores 2 — Semaphores | Read/taught; introduced |
 
 These chapters were not independently assessed, implemented, or retained.
-OSTEP Chapters 3–10 and 13–29 have been introduced; Chapter 13 also has a
+OSTEP Chapters 3–10 and 13–30 have been introduced; Chapter 13 also has a
 completed detailed revisit. The learner separately reported Chapters 11–12
-complete without a recorded lesson or assessment. OSTEP Chapter 30,
-*Condition Variables*, is active. Continue Chapters 30–50 in order,
+complete without a recorded lesson or assessment. OSTEP Chapter 31,
+*Semaphores*, is active. Continue Chapters 31–50 in order,
 then resume *The Little Book of
 Semaphores* Chapter 3 at mutex/multiplex; signaling and rendezvous were already
 taught.
@@ -83,7 +83,7 @@ recall instead of restarting their entire assessment.
   artifacts are not verified. Close these in the Day 6 consolidation checkpoint.
 - **Day 4 remaining:** boxing answer, CLR generic behavior, delegates, events,
   exceptions, collections, LINQ/iteration, component implementation/tests, assessment.
-- **OS books:** OSTEP 1–29 and Semaphores 1–2 are introduced only; OSTEP 30 is
+- **OS books:** OSTEP 1–30 and Semaphores 1–2 are introduced only; OSTEP 31 is
   active. Finish OSTEP first. Additional multilevel page-table and TLB
   translation problems were reviewed with supplied solutions; this was not an
   independent assessment. Semaphores Chapter 3 is paused after
