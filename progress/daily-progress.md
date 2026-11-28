@@ -1,7 +1,7 @@
 # Day-by-day progress
 
-**Reconciled:** 23 November 2026. **Active SWE unit:** Day 4; generic boxing
-exercise unanswered. **Active book unit:** OSTEP Chapter 3.
+**Reconciled:** 28 November 2026. **Active SWE unit:** Day 4; generic boxing
+exercise unanswered. **Active book unit:** OSTEP Chapter 20.
 
 Study days are curriculum positions, not calendar dates. All 112 positions are
 listed; every seventh day is rest/light recall. Future rows are not started even
@@ -12,13 +12,23 @@ Use [current state](current-state.md), [revision queue](revision-queue.md),
 [daily syllabus](../study-plan/16-week-daily-schedule.md), and `daily-state.json`.
 Update the matching row and JSON entry after every session; retain evidence and gaps.
 
-## Separate alternating OS-book track
+## Separate OS-book track
 
 This track does not advance the 112-day schedule by itself. OSTEP Chapters 1–2
 and Semaphores Chapters 1–2 were read/taught and marked introduced on
-22–23 November 2026. They have no independent assessment, implementation, or
-delayed-recall evidence yet. Continue with OSTEP Chapter 3, then Semaphores
-Chapter 3. See the [session record](../sessions/2026-11-22-to-23-os-books-chapters-1-2.md).
+22–23 November 2026. OSTEP Chapter 3 was read/taught on 24 November and marked
+introduced; Chapters 4–10 were read/taught and marked introduced. The learner
+reported Chapters 11–12 complete without a recorded lesson or assessment.
+Chapter 13 was introduced and its detailed revisit was completed; Chapter 14
+was taught in detail and marked introduced; Chapters 15–16 were taught in
+detail and marked introduced; Chapter 17 was taught in detail and marked
+introduced; Chapters 18–19 were taught in detail and marked introduced;
+Chapter 20 is active.
+Finish all OSTEP
+chapters in order before returning to Semaphores Chapter 3, which is paused after
+signaling/rendezvous. These units have no independent assessment, implementation,
+or delayed-recall evidence yet. See the
+[session record](../sessions/2026-11-22-to-23-os-books-chapters-1-2.md).
 
 | Week | Day | Syllabus | Session | Theory / practice / assessment | Mastery | Evidence |
 |---:|---:|---|---|---|---|---|

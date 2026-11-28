@@ -74,5 +74,7 @@ The learner marked the chapter done.
 - Ledger rows OS01, OS02, and S01–S08 advance from `planned` to `introduced`.
 - No row advances to `practised`, `assessed`, or `retained`.
 - The 112-day SWE schedule remains on Day 4; this book sequence is parallel.
-- Next: OSTEP Chapter 3, *A Dialogue on Virtualization*, followed by Semaphores
-  Chapter 3.
+- Sequence update on 24 November: finish OSTEP Chapters 3–50 before returning
+  to the semaphore book. Semaphores Chapter 3 started, and signaling/rendezvous
+  were taught; resume it later at mutex/multiplex. OSTEP Chapter 3 was completed
+  as introduced on 24 November; Chapter 4 is next.

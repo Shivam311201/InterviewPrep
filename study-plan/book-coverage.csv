@@ -1,23 +1,23 @@
 id,book,section,topic,owner_units,stage,assessment_family,status,evidence
 OS01,OSTEP-0.90,1,Book framing and system trade-offs,29,core,OS,introduced,sessions/2026-11-22-to-23-os-books-chapters-1-2.md
 OS02,OSTEP-0.90,2,CPU memory concurrency persistence and OS goals,29,core,OS,introduced,sessions/2026-11-22-to-23-os-books-chapters-1-2.md
-OS03,OSTEP-0.90,3,Virtualization framing,29,core,OS,planned,
-OS04,OSTEP-0.90,4,Process abstraction creation states and bookkeeping,12;29,core,OS,planned,
-OS05,OSTEP-0.90,5,Process APIs fork wait exec and errors,29,core,OS,planned,
-OS06,OSTEP-0.90,6,Controlled execution traps timers and switching,29,core,OS,planned,
-OS07,OSTEP-0.90,7,Scheduling metrics FIFO SJF STCF RR and I/O,30,core,OS,planned,
-OS08,OSTEP-0.90,8,MLFQ accounting boosting and tuning,30;66,core,OS,planned,
-OS09,OSTEP-0.90,9,Lottery stride and proportional shares,BX-OS-1,extension,OS,planned,
-OS10,OSTEP-0.90,10,Multicore queues synchronization affinity and balancing,BX-OS-1,extension,OS,planned,
-OS11,OSTEP-0.90,11,CPU virtualization synthesis,34,core,OS,planned,
-OS12,OSTEP-0.90,12,Memory virtualization framing,31,core,OS,planned,
-OS13,OSTEP-0.90,13,Address-space abstraction and isolation,12;31,core,OS,planned,
-OS14,OSTEP-0.90,14,Allocation APIs ownership common errors and OS support,5;31,core,OS,planned,
-OS15,OSTEP-0.90,15,Address relocation bounds and hardware versus OS roles,31,core,OS,planned,
-OS16,OSTEP-0.90,16,Segmentation sharing and fragmentation,31,core,OS,planned,
-OS17,OSTEP-0.90,17,Free-space splitting coalescing and allocator strategies,31,core,OS,planned,
-OS18,OSTEP-0.90,18,Page-table entries layout and translation traces,31,core,OS,planned,
-OS19,OSTEP-0.90,19,TLB algorithm locality context-switch and replacement issues,31,core,OS,planned,
+OS03,OSTEP-0.90,3,Virtualization framing,29,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
+OS04,OSTEP-0.90,4,Process abstraction creation states and bookkeeping,12;29,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
+OS05,OSTEP-0.90,5,Process APIs fork wait exec and errors,29,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
+OS06,OSTEP-0.90,6,Controlled execution traps timers and switching,29,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
+OS07,OSTEP-0.90,7,Scheduling metrics FIFO SJF STCF RR and I/O,30,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
+OS08,OSTEP-0.90,8,MLFQ accounting boosting and tuning,30;66,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
+OS09,OSTEP-0.90,9,Lottery stride and proportional shares,BX-OS-1,extension,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
+OS10,OSTEP-0.90,10,Multicore queues synchronization affinity and balancing,BX-OS-1,extension,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
+OS11,OSTEP-0.90,11,CPU virtualization synthesis,34,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
+OS12,OSTEP-0.90,12,Memory virtualization framing,31,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
+OS13,OSTEP-0.90,13,Address-space abstraction and isolation,12;31,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
+OS14,OSTEP-0.90,14,Allocation APIs ownership common errors and OS support,5;31,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
+OS15,OSTEP-0.90,15,Address relocation bounds and hardware versus OS roles,31,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
+OS16,OSTEP-0.90,16,Segmentation sharing and fragmentation,31,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
+OS17,OSTEP-0.90,17,Free-space splitting coalescing and allocator strategies,31,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
+OS18,OSTEP-0.90,18,Page-table entries layout and translation traces,31,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
+OS19,OSTEP-0.90,19,TLB algorithm locality context-switch and replacement issues,31,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
 OS20,OSTEP-0.90,20,Page sizes multilevel and inverted tables,31,core,OS,planned,
 OS21,OSTEP-0.90,21,Swap present bits faults replacement and control flow,31,core,OS,planned,
 OS22,OSTEP-0.90,22,OPT FIFO random LRU clock dirty pages and thrashing,31;107,core,OS,planned,

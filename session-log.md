@@ -61,7 +61,20 @@ Evidence:
 - [OSTEP/Semaphores Chapters 1–2](sessions/2026-11-22-to-23-os-books-chapters-1-2.md)
 - [Book ledger](study-plan/book-coverage.csv)
 
-Next book unit: OSTEP Chapter 3, followed by Semaphores Chapter 3. The 112-day
+Sequence update: Semaphores Chapter 3 began and covered signaling/rendezvous.
+On 24 November, the learner chose to pause it and complete OSTEP end to end
+first. OSTEP Chapters 3–10 were read/taught and marked introduced. The learner
+reported Chapters 11–12 complete without a recorded lesson or assessment.
+Chapter 13 was introduced and its detailed pass was completed on 28 November;
+Chapters 14–15 were then taught in detail and marked introduced; Chapter 16 is
+also taught in detail and marked introduced; Chapter 17 was taught in detail
+and marked introduced; Chapter 18 was taught in detail and marked introduced;
+Chapter 19 was taught in detail and marked introduced; Chapter 20 is now active.
+Chapter 5 required follow-up explanations of `exec()`, zombies,
+shell creation, and pipes. Chapter 6 required follow-ups on launching terminal
+programs, return-from-trap, and kernel stacks. Chapter 7 included answered
+scheduling calculations and response-time equations; these were not an
+independent assessment. Semaphores Chapter 3 will later resume at mutex/multiplex. The 112-day
 SWE schedule remains on Day 4.
 
 This is a structured record of the lesson's questions, follow-ups, corrections, and concepts. Quiz questions are recorded in `assessments/quizzes/memory-gc-quiz.md`; topic notes are in `notes/csharp-oop/memory-and-gc.md`.

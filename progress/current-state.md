@@ -1,6 +1,6 @@
 # Current preparation state
 
-**Reconciled:** 23 November 2026, from the active thread of the shared ChatGPT
+**Reconciled:** 26 November 2026, from the active thread of the shared ChatGPT
 conversation, the follow-up CLI study sessions, and repository baseline
 `864ce0e9b2298f92ee803111e1518a43f891242f`.
 The migration was prepared locally. On 1 November 2026, the learner authorized
@@ -30,10 +30,12 @@ Then finish CLR generic behavior before delegates/events. No formal Day 4 score
 has been assigned; the follow-up exposed gaps in constructed type identity and
 the exact meaning of `class`, `struct`, and `new()` constraints.
 
-### Alternating OS books
+### OS book completion track
 
-The learner requested an end-to-end alternating sequence using the supplied
-OSTEP 0.90 and *The Little Book of Semaphores* 2.2.2 PDFs.
+The learner initially requested an alternating sequence using the supplied
+OSTEP 0.90 and *The Little Book of Semaphores* 2.2.2 PDFs. On 24 November,
+the learner changed the order: finish OSTEP end to end first, then resume the
+semaphore book.
 
 | Sequence | Chapter | Evidence status |
 |---:|---|---|
@@ -43,8 +45,13 @@ OSTEP 0.90 and *The Little Book of Semaphores* 2.2.2 PDFs.
 | 4 | Semaphores 2 — Semaphores | Read/taught; introduced |
 
 These chapters were not independently assessed, implemented, or retained.
-**Next book unit:** OSTEP Chapter 3, *A Dialogue on Virtualization*. Continue
-alternating with Semaphores Chapter 3 afterward.
+OSTEP Chapters 3–10 and 13–19 have been introduced; Chapter 13 also has a
+completed detailed revisit. The learner separately reported Chapters 11–12
+complete without a recorded lesson or assessment. OSTEP Chapter 20, *Paging:
+Smaller Tables*, is currently in progress. Continue Chapters 21–50 in order afterward,
+then resume *The Little Book of
+Semaphores* Chapter 3 at mutex/multiplex; signaling and rendezvous were already
+taught.
 
 ## Progress without false completion
 
@@ -76,8 +83,10 @@ recall instead of restarting their entire assessment.
   artifacts are not verified. Close these in the Day 6 consolidation checkpoint.
 - **Day 4 remaining:** boxing answer, CLR generic behavior, delegates, events,
   exceptions, collections, LINQ/iteration, component implementation/tests, assessment.
-- **OS books:** OSTEP 1–2 and Semaphores 1–2 are introduced only. OSTEP 3 is
-  next; no implementation, independent assessment, or delayed-recall evidence exists.
+- **OS books:** OSTEP 1–19 and Semaphores 1–2 are introduced only; OSTEP 20 is
+  in progress. Finish OSTEP first. Semaphores Chapter 3 is paused after
+  signaling/rendezvous; no implementation, independent assessment, or
+  delayed-recall evidence exists.
 - **Earlier GC/OS:** preserve existing notes and quiz evidence; avoid reteaching
   everything or counting introductions as completion of the dedicated OS weeks.
 

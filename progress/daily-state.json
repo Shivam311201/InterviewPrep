@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-23",
+  "updated_on": "2026-11-28",
   "timezone": "+05:30",
   "baseline_commit": "864ce0e9b2298f92ee803111e1518a43f891242f",
   "source_chat": "https://chatgpt.com/share/6ae715c6-f104-83ee-ab7a-34752f6464fd",
@@ -28,13 +28,16 @@
     "source_message": "cli-2026-11-01-generics-follow-up"
   },
   "book_track": {
-    "updated_on": "2026-11-23",
-    "sequence": "Alternate one OSTEP chapter with one Little Book of Semaphores chapter; after the shorter semaphore book ends, continue OSTEP.",
+    "updated_on": "2026-11-28",
+    "sequence": "Finish OSTEP Chapters 1-50 in order, then resume Little Book of Semaphores from Chapter 3.",
     "assessment_mode": "Include quizzes with answers; learner signals chapter completion by saying done.",
     "active_book": "OSTEP-0.90",
-    "next_chapter": "3",
-    "next_topic": "A Dialogue on Virtualization",
-    "evidence": "sessions/2026-11-22-to-23-os-books-chapters-1-2.md",
+    "next_chapter": "20",
+    "next_topic": "Paging: Smaller Tables",
+    "current_status": "in_progress",
+    "following_unit": "OSTEP-0.90 Chapter 21 - Beyond Physical Memory: Mechanisms",
+    "paused_unit": "Semaphores-2.2.2 Chapter 3 - resume at mutex and multiplex",
+    "evidence": "sessions/2026-11-24-ostep-chapters-3-plus.md",
     "completed_reading": [
       {
         "book": "OSTEP-0.90",
@@ -54,6 +57,93 @@
       {
         "book": "Semaphores-2.2.2",
         "chapter": "2",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "3",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "4",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "5",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "6",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "7",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "8",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "9",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "10",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "11",
+        "status": "introduced",
+        "evidence_note": "learner-reported completion; no recorded lesson or assessment"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "12",
+        "status": "introduced",
+        "evidence_note": "learner-reported completion; no recorded lesson or assessment"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "13",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "14",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "15",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "16",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "17",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "18",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "19",
         "status": "introduced"
       }
     ]
