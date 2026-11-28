@@ -1,7 +1,7 @@
 # Day-by-day progress
 
 **Reconciled:** 28 November 2026. **Active SWE unit:** Day 4; generic boxing
-exercise unanswered. **Active book unit:** OSTEP Chapter 26.
+exercise unanswered. **Active book unit:** OSTEP Chapter 27.
 
 Study days are curriculum positions, not calendar dates. All 112 positions are
 listed; every seventh day is rest/light recall. Future rows are not started even
@@ -26,7 +26,8 @@ introduced; Chapters 18–19 were taught in detail and marked introduced;
 Chapter 20 was taught in detail and marked introduced; Chapter 21 was taught
 and marked introduced; Chapter 22 was taught and marked introduced; Chapter 23
 was taught and marked introduced; Chapter 24 was taught and marked introduced;
-Chapter 25 was taught and marked introduced; Chapter 26 is active. Additional
+Chapter 25 was taught and marked introduced; Chapter 26 was taught and marked
+introduced; Chapter 27 is active. Additional
 multilevel page-table
 and TLB translation problems with supplied solutions were reviewed; no
 independent assessment result was produced.

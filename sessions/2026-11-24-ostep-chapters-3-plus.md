@@ -583,3 +583,19 @@ and synchronization overhead.
 The lost-update trace and answered review were instructor-provided and do not
 constitute an independent learner assessment. The learner marked Chapter 25
 done on 28 November 2026.
+
+## Chapter 26 — Concurrency: An Introduction
+
+**Status:** read/taught; introduced. No independent implementation, formal
+assessment, simulator run, or delayed-retention result exists.
+
+Covered why threads are used for parallelism and overlapping CPU work with I/O;
+shared process state versus per-thread program counters, registers, stacks, and
+scheduling state; thread creation and context switching; the expansion of a
+shared increment into load/add/store; interruption-driven lost updates even on
+one CPU; race conditions, critical sections, atomicity, nondeterminism, and the
+need for both mutual exclusion and condition-based waiting.
+
+The execution traces and answered review were instructor-provided and do not
+constitute an independent learner assessment. The learner marked Chapter 26
+done on 28 November 2026.
