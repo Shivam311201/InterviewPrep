@@ -71,8 +71,9 @@ also taught in detail and marked introduced; Chapter 17 was taught in detail
 and marked introduced; Chapter 18 was taught in detail and marked introduced;
 Chapter 19 was taught in detail and marked introduced; Chapter 20 was taught in
 detail and marked introduced; Chapter 21 was taught and marked introduced;
-Chapter 22 is next. Additional virtual-to-physical translation practice was
-requested before continuing.
+Chapter 22 is active. Additional multilevel page-table and TLB translation
+problems were reviewed with supplied solutions before continuing; this was not
+an independent assessment.
 Chapter 5 required follow-up explanations of `exec()`, zombies,
 shell creation, and pipes. Chapter 6 required follow-ups on launching terminal
 programs, return-from-trap, and kernel stacks. Chapter 7 included answered

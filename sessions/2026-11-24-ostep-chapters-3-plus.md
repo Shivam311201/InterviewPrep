@@ -312,3 +312,9 @@ The answered review was instructor-provided and does not constitute an
 independent learner assessment. The learner marked Chapter 21 done on
 28 November 2026, while explicitly requesting more virtual-to-physical
 address-mapping problems before continuing.
+
+The follow-up practice combined multilevel page-table walks with TLB hits,
+TLB misses, PDE/PTE address calculation, page faults, TLB refill, and final
+physical-address formation. Problems and solutions were supplied together;
+the learner marked the practice done on 28 November 2026. This records guided
+review, not an independent translation result.

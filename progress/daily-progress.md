@@ -1,7 +1,7 @@
 # Day-by-day progress
 
 **Reconciled:** 28 November 2026. **Active SWE unit:** Day 4; generic boxing
-exercise unanswered. **Next book unit:** OSTEP Chapter 22.
+exercise unanswered. **Active book unit:** OSTEP Chapter 22.
 
 Study days are curriculum positions, not calendar dates. All 112 positions are
 listed; every seventh day is rest/light recall. Future rows are not started even
@@ -24,8 +24,9 @@ was taught in detail and marked introduced; Chapters 15–16 were taught in
 detail and marked introduced; Chapter 17 was taught in detail and marked
 introduced; Chapters 18–19 were taught in detail and marked introduced;
 Chapter 20 was taught in detail and marked introduced; Chapter 21 was taught
-and marked introduced; Chapter 22 is next. Additional virtual-to-physical
-address-translation practice remains requested.
+and marked introduced; Chapter 22 is active. Additional multilevel page-table
+and TLB translation problems with supplied solutions were reviewed; no
+independent assessment result was produced.
 Finish all OSTEP
 chapters in order before returning to Semaphores Chapter 3, which is paused after
 signaling/rendezvous. These units have no independent assessment, implementation,

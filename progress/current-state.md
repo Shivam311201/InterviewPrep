@@ -84,8 +84,9 @@ recall instead of restarting their entire assessment.
 - **Day 4 remaining:** boxing answer, CLR generic behavior, delegates, events,
   exceptions, collections, LINQ/iteration, component implementation/tests, assessment.
 - **OS books:** OSTEP 1–21 and Semaphores 1–2 are introduced only; OSTEP 22 is
-  next. Finish OSTEP first. The learner requested additional virtual-to-physical
-  address-translation practice. Semaphores Chapter 3 is paused after
+  active. Finish OSTEP first. Additional multilevel page-table and TLB
+  translation problems were reviewed with supplied solutions; this was not an
+  independent assessment. Semaphores Chapter 3 is paused after
   signaling/rendezvous; no implementation, independent assessment, or
   delayed-recall evidence exists.
 - **Earlier GC/OS:** preserve existing notes and quiz evidence; avoid reteaching
