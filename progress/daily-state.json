@@ -32,10 +32,10 @@
     "sequence": "Finish OSTEP Chapters 1-50 in order, then resume Little Book of Semaphores from Chapter 3.",
     "assessment_mode": "Include quizzes with answers; learner signals chapter completion by saying done.",
     "active_book": "OSTEP-0.90",
-    "next_chapter": "29",
-    "next_topic": "Lock-based Concurrent Data Structures",
+    "next_chapter": "30",
+    "next_topic": "Condition Variables",
     "current_status": "in_progress",
-    "following_unit": "OSTEP-0.90 Chapter 30 - Condition Variables",
+    "following_unit": "OSTEP-0.90 Chapter 31 - Semaphores",
     "paused_unit": "Semaphores-2.2.2 Chapter 3 - resume at mutex and multiplex",
     "evidence": "sessions/2026-11-24-ostep-chapters-3-plus.md",
     "completed_reading": [
@@ -189,6 +189,11 @@
       {
         "book": "OSTEP-0.90",
         "chapter": "28",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "29",
         "status": "introduced"
       }
     ]

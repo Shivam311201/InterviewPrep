@@ -636,3 +636,20 @@ wait queues; queue-based fairness; and why normal code should prefer
 The code and answered review were instructor-provided and were not compiled or
 independently explained by the learner. The learner marked Chapter 28 done on
 28 November 2026.
+
+## Chapter 29 — Lock-based Concurrent Data Structures
+
+**Status:** read/taught; introduced. No independent implementation, formal
+assessment, compiled program, or delayed-retention result exists.
+
+Covered correctness and scalability for lock-based structures in C++:
+single-lock counters, approximate local counters with periodic global updates,
+coarse-grained linked-list locking, node-level locking complexity, separate
+queue head/tail locks, dummy nodes, per-bucket hash-table locks, and the
+trade-offs between coarse and fine-grained synchronization. The lesson
+emphasized starting with the simplest correct design and refining granularity
+only after measured contention.
+
+The code and answered review were instructor-provided and were not compiled or
+independently explained by the learner. The learner marked Chapter 29 done on
+28 November 2026.
