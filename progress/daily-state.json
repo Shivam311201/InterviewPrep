@@ -32,10 +32,10 @@
     "sequence": "Finish OSTEP Chapters 1-50 in order, then resume Little Book of Semaphores from Chapter 3.",
     "assessment_mode": "Include quizzes with answers; learner signals chapter completion by saying done.",
     "active_book": "OSTEP-0.90",
-    "next_chapter": "22",
-    "next_topic": "Beyond Physical Memory: Policies",
+    "next_chapter": "23",
+    "next_topic": "Complete Virtual Memory Systems",
     "current_status": "in_progress",
-    "following_unit": "OSTEP-0.90 Chapter 23 - Complete Virtual Memory Systems",
+    "following_unit": "OSTEP-0.90 Chapter 24 - Summary Dialogue on Memory Virtualization",
     "paused_unit": "Semaphores-2.2.2 Chapter 3 - resume at mutex and multiplex",
     "evidence": "sessions/2026-11-24-ostep-chapters-3-plus.md",
     "completed_reading": [
@@ -154,6 +154,11 @@
       {
         "book": "OSTEP-0.90",
         "chapter": "21",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "22",
         "status": "introduced"
       }
     ]

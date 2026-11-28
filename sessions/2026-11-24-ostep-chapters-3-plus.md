@@ -520,3 +520,18 @@ Check TLB
                          +-- present     -> refill TLB -> form physical address
                          +-- not present -> page fault -> load page -> restart
 ```
+
+## Chapter 22 — Beyond Physical Memory: Policies
+
+**Status:** read/taught; introduced. No independent implementation, formal
+assessment, simulator run, or delayed-retention result exists.
+
+Covered the goal of page-replacement policy; the future-aware optimal policy as
+a comparison baseline; FIFO and Belady's anomaly; random replacement; LRU and
+the cost of exact recency tracking; Clock/second-chance approximation with use
+bits; clean versus dirty eviction cost; and thrashing when active working sets
+exceed available memory.
+
+The answered review was instructor-provided and does not constitute an
+independent learner assessment. The learner marked Chapter 22 done on
+28 November 2026.
