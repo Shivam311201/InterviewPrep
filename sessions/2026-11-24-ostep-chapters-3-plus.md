@@ -535,3 +535,19 @@ exceed available memory.
 The answered review was instructor-provided and does not constitute an
 independent learner assessment. The learner marked Chapter 22 done on
 28 November 2026.
+
+## Chapter 23 — Complete Virtual Memory Systems
+
+**Status:** read/taught; introduced. No independent implementation, formal
+assessment, simulator run, or delayed-retention result exists.
+
+Used VAX/VMS as an integrated virtual-memory case study. Covered its 32-bit
+addresses and 512-byte pages, the page-table pressure created by small pages,
+separate P0/P1/system regions, upward-growing heap and downward-growing stack,
+pageable process page tables with essential translation state kept resident,
+replacement approximations, dirty-page clustering, demand-zero allocation, and
+copy-on-write sharing followed by protection-fault-driven copying.
+
+The answered review was instructor-provided and does not constitute an
+independent learner assessment. The learner marked Chapter 23 done on
+28 November 2026.
