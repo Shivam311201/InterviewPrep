@@ -72,7 +72,8 @@ and marked introduced; Chapter 18 was taught in detail and marked introduced;
 Chapter 19 was taught in detail and marked introduced; Chapter 20 was taught in
 detail and marked introduced; Chapter 21 was taught and marked introduced;
 Chapter 22 was taught and marked introduced; Chapter 23 was taught and marked
-introduced; Chapter 24 is active. Additional
+introduced; Chapter 24 was taught and marked introduced; Chapter 25 is active.
+Additional
 multilevel page-table and TLB translation
 problems were reviewed with supplied solutions before continuing; this was not
 an independent assessment.

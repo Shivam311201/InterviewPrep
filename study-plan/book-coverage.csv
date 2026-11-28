@@ -22,7 +22,7 @@ OS20,OSTEP-0.90,20,Page sizes multilevel and inverted tables,31,core,OS,introduc
 OS21,OSTEP-0.90,21,Swap present bits faults replacement and control flow,31,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
 OS22,OSTEP-0.90,22,OPT FIFO random LRU clock dirty pages and thrashing,31;107,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
 OS23,OSTEP-0.90,23,VAX memory case study and historical trade-offs,BX-OS-1,extension,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
-OS24,OSTEP-0.90,24,Memory virtualization synthesis,34,core,OS,planned,
+OS24,OSTEP-0.90,24,Memory virtualization synthesis,34,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
 OS25,OSTEP-0.90,25,Concurrency framing,18,core,OS,planned,
 OS26,OSTEP-0.90,26,Thread creation shared state scheduling and atomicity,18;32,core,OS,planned,
 OS27,OSTEP-0.90,27,Thread creation join locks condition APIs and execution,32,core,OS,planned,

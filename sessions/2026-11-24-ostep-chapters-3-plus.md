@@ -551,3 +551,20 @@ copy-on-write sharing followed by protection-fault-driven copying.
 The answered review was instructor-provided and does not constitute an
 independent learner assessment. The learner marked Chapter 23 done on
 28 November 2026.
+
+## Chapter 24 — Summary Dialogue on Memory Virtualization
+
+**Status:** read/taught; introduced. No independent implementation, formal
+assessment, simulator run, or delayed-retention result exists.
+
+Synthesized the memory-virtualization section: private address spaces,
+VPN/offset decomposition, TLB hit and miss paths, multilevel page-table walks,
+valid/present/protection outcomes, page-fault handling, frame allocation or
+replacement, dirty-page writeback, instruction restart, paging benefits and
+costs, and the distinction between mechanisms and policies. An integrated
+translation followed a TLB miss through PDE/PTE lookup, a non-present page,
+loading into PFN 9, TLB refill, restart, and physical address `0x9004`.
+
+The worked translation and answered review were instructor-provided and do not
+constitute an independent learner assessment. The learner marked Chapter 24
+done on 28 November 2026.
