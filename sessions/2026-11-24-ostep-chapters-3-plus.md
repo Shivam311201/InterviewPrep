@@ -318,3 +318,205 @@ TLB misses, PDE/PTE address calculation, page faults, TLB refill, and final
 physical-address formation. Problems and solutions were supplied together;
 the learner marked the practice done on 28 November 2026. This records guided
 review, not an independent translation result.
+
+### Virtual-to-physical address practice with supplied solutions
+
+These are instructor-provided practice problems and solutions. They preserve
+the learner's preferred binary-first, step-by-step format and are not evidence
+of an independent assessment result.
+
+#### Problem 1 — Single-level paging
+
+```text
+Virtual address = 00101101 10100110
+Page size = 256 bytes = 2^8
+PTE[45] = PFN 7
+```
+
+Solution:
+
+```text
+VPN    = 00101101 = 45
+Offset = 10100110 = 166
+
+Physical address = (7 * 256) + 166
+                 = 1958
+
+Binary physical address = 00000111 10100110
+                          PFN      offset
+```
+
+#### Problem 2 — Invalid page
+
+```text
+VPN = 20
+PTE[20].valid = 0
+```
+
+Solution: no physical address is produced. The access is invalid, so hardware
+traps into the OS.
+
+#### Problem 3 — Valid page currently on disk
+
+```text
+VPN = 8
+Offset = 50
+valid = 1
+present = 0
+```
+
+Suppose the OS loads the page into PFN 12. A page fault occurs first; after the
+load:
+
+```text
+Physical address = (12 * 4096) + 50
+                 = 49202
+```
+
+#### Problem 4 — Two-level page table
+
+```text
+PD index  = 2
+PT index  = 5
+Offset    = 100
+Page size = 4096
+PDBR      = 8192
+PDE size  = 4 bytes
+PDE[2]    = PFN 6
+PTE[5]    = PFN 11
+```
+
+Solution:
+
+```text
+PDE address = 8192 + (2 * 4)
+            = 8200
+
+Page-table base = 6 * 4096
+                = 24576
+
+PTE address = 24576 + (5 * 4)
+            = 24596
+
+Physical address = (11 * 4096) + 100
+                 = 45156
+```
+
+PFN 6 identifies the frame containing the page table, index 5 selects an entry
+inside that table, and PFN 11 identifies the frame containing the actual data.
+
+#### Problem 5 — Find the page-directory index
+
+Each directory entry covers 4 MB. Which entry covers virtual address 10 MB?
+
+```text
+Directory index = floor(10 MB / 4 MB)
+                = 2
+
+Index 0 covers 0–4 MB
+Index 1 covers 4–8 MB
+Index 2 covers 8–12 MB
+```
+
+Therefore, 10 MB uses directory index 2.
+
+### Multilevel page-table practice with a TLB
+
+Assume a 32-bit virtual address divided as:
+
+```text
+10-bit PD index | 10-bit PT index | 12-bit offset
+Page size = 4096 bytes
+```
+
+The TLB caches the final VPN-to-PFN mapping; it does not cache one page-table
+level at a time in these examples.
+
+#### Problem 6 — TLB hit
+
+```text
+PD index = 1
+PT index = 3
+Offset   = 4
+TLB contains VPN 1027 -> PFN 9
+```
+
+Solution:
+
+```text
+VPN = (PD index * 1024) + PT index
+    = (1 * 1024) + 3
+    = 1027
+
+Physical address = (9 * 4096) + 4
+                 = 0x9004
+```
+
+Because this is a TLB hit, neither the PDE nor PTE needs to be read.
+
+#### Problem 7 — TLB miss followed by a successful page-table walk
+
+```text
+PDBR = 0x1000
+PD index = 1
+PT index = 3
+Offset = 4
+PDE[1] contains PFN 5
+PTE[3] contains PFN 9
+```
+
+Solution:
+
+```text
+PDE address = 0x1000 + (1 * 4)
+            = 0x1004
+
+Page-table base = 5 * 4096
+                = 0x5000
+
+PTE address = 0x5000 + (3 * 4)
+            = 0x500C
+
+Physical address = (9 * 4096) + 4
+                 = 0x9004
+```
+
+The hardware can then cache `VPN 1027 -> PFN 9` in the TLB.
+
+#### Problem 8 — TLB miss followed by a page fault
+
+```text
+PD index = 2
+PT index = 5
+Offset = 100
+PDE[2] points to a page table in PFN 6
+PTE[5].present = 0
+```
+
+Solution:
+
+1. The TLB lookup misses.
+2. The system reads PDE 2 and locates the second-level table in PFN 6.
+3. It reads PTE 5 and finds `present = 0`.
+4. Hardware traps into the OS page-fault handler.
+5. Suppose the OS loads the page into PFN 12.
+6. The OS updates the PTE; the translation is inserted into the TLB.
+7. The faulting instruction restarts.
+
+```text
+Physical address = (12 * 4096) + 100
+                 = 0xC064
+```
+
+Overall decision path:
+
+```text
+Check TLB
+  |
+  +-- hit  -> obtain PFN -> form physical address
+  |
+  +-- miss -> read PDE -> read PTE
+                         |
+                         +-- present     -> refill TLB -> form physical address
+                         +-- not present -> page fault -> load page -> restart
+```
