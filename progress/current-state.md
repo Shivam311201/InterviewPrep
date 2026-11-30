@@ -59,8 +59,15 @@ architecture, mechanisms, metrics, trade-offs, ownership boundaries, failure
 modes, and likely follow-ups behind every experience bullet and technical skill.
 The complete sequence is therefore twelve hours / 720 minutes.
 
-The DBMS pass is now active at Block 1. All later compressed blocks remain
-planned and not started.
+DBMS Block 1, foundations and the relational model, was taught and
+learner-marked done. DB01–DB02 are introduced without independent assessment.
+The learner subsequently requested a restart from the beginning. The DBMS pass
+revisited Block 1 and marked it done. This repetition is reinforcement, not an
+independent assessment, so DB01–DB02 remain introduced. The DBMS pass is now
+through Block 2, SQL end to end. DB03–DB05 are introduced without independent
+queries, database execution, or assessment. Block 3, data modeling and
+normalization, is active. All later compressed blocks remain planned and not
+started.
 
 OSTEP Chapter 33 remains active. Close Chapters 33–34 before treating Chapter 35
 as the next in-order book chapter; the persistence plan does not silently skip

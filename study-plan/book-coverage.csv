@@ -99,11 +99,11 @@ S47,Semaphores-2.2.2,9.1,C parent child mutex and synchronization errors,BX-SYNC
 S48,Semaphores-2.2.2,9.2,Semaphore implementation and wait queues,BX-SYNC-7,extension,OS,planned,
 S49,Semaphores-2.2.2,A,Python semaphore thread creation and interrupt cleanup,BX-SYNC-7,extension,OS,planned,
 S50,Semaphores-2.2.2,B,POSIX build create join semaphore and cleanup,BX-SYNC-7,extension,OS,planned,
-DB01,DBSC-7,1,Database purpose abstractions and architecture,10;36,core,DBMS,planned,
-DB02,DBSC-7,2,Relational model keys algebra and integrity,10;36,core,DBMS,planned,
-DB03,DBSC-7,3,SQL fundamentals and query semantics,19;36,core,DBMS,planned,
-DB04,DBSC-7,4,Intermediate SQL joins views integrity and transactions,36;40,core,DBMS,planned,
-DB05,DBSC-7,5,Advanced SQL functions triggers and application access,BX-DB-1,extension,DBMS,planned,
+DB01,DBSC-7,1,Database purpose abstractions and architecture,10;36,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB02,DBSC-7,2,Relational model keys algebra and integrity,10;36,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB03,DBSC-7,3,SQL fundamentals and query semantics,19;36,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB04,DBSC-7,4,Intermediate SQL joins views integrity and transactions,36;40,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB05,DBSC-7,5,Advanced SQL functions triggers and application access,BX-DB-1,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
 DB06,DBSC-7,6,Entity-relationship modeling and mapping,36;37,core,DBMS,planned,
 DB07,DBSC-7,7,Relational dependencies normalization and decomposition,37,core,DBMS,planned,
 DB08,DBSC-7,8,Complex structured semi-structured and temporal values,BX-DB-1,extension,DBMS,planned,
