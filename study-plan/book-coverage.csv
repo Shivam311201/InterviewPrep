@@ -104,8 +104,8 @@ DB02,DBSC-7,2,Relational model keys algebra and integrity,10;36,core,DBMS,introd
 DB03,DBSC-7,3,SQL fundamentals and query semantics,19;36,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
 DB04,DBSC-7,4,Intermediate SQL joins views integrity and transactions,36;40,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
 DB05,DBSC-7,5,Advanced SQL functions triggers and application access,BX-DB-1,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
-DB06,DBSC-7,6,Entity-relationship modeling and mapping,36;37,core,DBMS,planned,
-DB07,DBSC-7,7,Relational dependencies normalization and decomposition,37,core,DBMS,planned,
+DB06,DBSC-7,6,Entity-relationship modeling and mapping,36;37,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB07,DBSC-7,7,Relational dependencies normalization and decomposition,37,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
 DB08,DBSC-7,8,Complex structured semi-structured and temporal values,BX-DB-1,extension,DBMS,planned,
 DB09,DBSC-7,9,Application access transactions authorization and parameterization,40;80,core,DBMS,planned,
 DB10,DBSC-7,10,Big-data storage and processing models,BX-DB-2,extension,DBMS,planned,
@@ -126,7 +126,7 @@ DB24,DBSC-7,24,Advanced index structures and access methods,BX-DB-4,extension,DB
 DB25,DBSC-7,25,Advanced application data and transaction patterns,BX-DB-1,extension,DBMS,planned,
 DB26,DBSC-7,26,Blockchain data trust consensus and database comparison,BX-DB-5,extension,DBMS,planned,
 DB27,DBSC-7,27,Formal relational query languages,BX-DB-4,extension,DBMS,planned,
-DB28,DBSC-7,28,Advanced dependencies relational design and decomposition,BX-DB-4,extension,DBMS,planned,
+DB28,DBSC-7,28,Advanced dependencies relational design and decomposition,BX-DB-4,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
 DB29,DBSC-7,29,Object databases identity relationships and query models,BX-DB-5,extension,DBMS,planned,
 DB30,DBSC-7,30,XML structure query and storage,BX-DB-5,extension,DBMS,planned,
 DB31,DBSC-7,31,Information retrieval indexes ranking and query evaluation,BX-DB-5;92,extension,DBMS,planned,

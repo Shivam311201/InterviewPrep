@@ -66,7 +66,10 @@ revisited Block 1 and marked it done. This repetition is reinforcement, not an
 independent assessment, so DB01–DB02 remain introduced. The DBMS pass is now
 through Block 2, SQL end to end. DB03–DB05 are introduced without independent
 queries, database execution, or assessment. Block 3, data modeling and
-normalization, is active. All later compressed blocks remain planned and not
+normalization, was taught and learner-marked done after detailed follow-ups on
+integrity constraints and normalization. DB06, DB07, and DB28 are introduced
+without independent assessment. Block 4, complex data, applications, analytics,
+and big data, is next. All later compressed blocks remain planned and not
 started.
 
 OSTEP Chapter 33 remains active. Close Chapters 33–34 before treating Chapter 35
