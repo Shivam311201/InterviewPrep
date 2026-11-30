@@ -14,9 +14,10 @@ Use the Git history and verified remote branch to establish publication status.
 The learner requested a no-topic-skipped DBMS pass constrained to four hours,
 followed by one hour of Azure AI Search. The
 [four-hour complete-pass plan](../study-plan/dbms-four-hour-complete-pass.md)
-covers every DBMS ledger unit, with timed outputs and checkpoints. It is not yet
-started and does not replace the full daily roadmap, runnable SQL experiments,
-assessment, or delayed recall.
+covers every DBMS ledger unit, with timed outputs and checkpoints. The learner
+completed all 11 content blocks and the final oral synthesis on 30 November
+2026. DB01–DB32 are introduced, not independently assessed or mastered; runnable
+SQL experiments and delayed recall remain open.
 
 After that pass, continue with the
 [search-engine internals and Azure AI Search module](../study-plan/search-internals-azure-ai-search.md).
@@ -24,7 +25,7 @@ This is a one-hour Azure AI Search interview pass with only the minimum
 transferable search-engine internals needed to reason about indexing and
 retrieval. It does not include a separate Elasticsearch course, and the two
 products are not treated as interchangeable. This extension is planned, not
-started.
+started. Block 1, search foundations, is active.
 
 After those five hours, continue with the
 [two-hour OSTEP persistence pass](../study-plan/ostep-persistence-two-hour-pass.md).
@@ -69,8 +70,24 @@ queries, database execution, or assessment. Block 3, data modeling and
 normalization, was taught and learner-marked done after detailed follow-ups on
 integrity constraints and normalization. DB06, DB07, and DB28 are introduced
 without independent assessment. Block 4, complex data, applications, analytics,
-and big data, is next. All later compressed blocks remain planned and not
-started.
+and big data, was taught and learner-marked done; DB08–DB11 and DB25 are
+introduced without independent assessment. The planned 10-minute break is
+complete. Block 5, storage and physical layout, was taught and learner-marked
+done; DB12–DB13 are introduced without independent assessment. Block 6,
+indexes and access methods, was taught and learner-marked done; DB14 and DB24
+are introduced without independent assessment. Block 7, query execution and
+optimization, was taught and learner-marked done; DB15–DB16 are introduced
+without independent assessment. Block 8, transactions and concurrency control,
+was taught and learner-marked done; DB17–DB18 are introduced without
+independent assessment. Block 9, logging, recovery, and durability, was taught
+and learner-marked done; DB19 is introduced without independent assessment.
+Block 10, architecture, parallelism, and distribution, was taught and
+learner-marked done; DB20–DB23 are introduced without independent assessment.
+Block 11, remaining extensions and PostgreSQL synthesis, was taught and
+learner-marked done; DB26, DB27, and DB29–DB32 are introduced without
+independent assessment. All DB01–DB32 units and the final DBMS oral synthesis
+are complete as conceptual exposure. Practical work, assessment, and retention
+remain open. The compressed sequence is now active at Azure AI Search Block 1.
 
 OSTEP Chapter 33 remains active. Close Chapters 33–34 before treating Chapter 35
 as the next in-order book chapter; the persistence plan does not silently skip

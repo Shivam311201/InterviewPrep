@@ -106,31 +106,31 @@ DB04,DBSC-7,4,Intermediate SQL joins views integrity and transactions,36;40,core
 DB05,DBSC-7,5,Advanced SQL functions triggers and application access,BX-DB-1,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
 DB06,DBSC-7,6,Entity-relationship modeling and mapping,36;37,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
 DB07,DBSC-7,7,Relational dependencies normalization and decomposition,37,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
-DB08,DBSC-7,8,Complex structured semi-structured and temporal values,BX-DB-1,extension,DBMS,planned,
-DB09,DBSC-7,9,Application access transactions authorization and parameterization,40;80,core,DBMS,planned,
-DB10,DBSC-7,10,Big-data storage and processing models,BX-DB-2,extension,DBMS,planned,
-DB11,DBSC-7,11,Data analysis aggregation and analytical pipelines,BX-DB-2,extension,DBMS,planned,
-DB12,DBSC-7,12,Physical storage reliability and I/O,38,core,DBMS,planned,
-DB13,DBSC-7,13,Records pages buffers and data layouts,38;39,core,DBMS,planned,
-DB14,DBSC-7,14,Ordered hashing composite and covering indexes,38;61,core,DBMS,planned,
-DB15,DBSC-7,15,Relational operators join algorithms and execution,39,core,DBMS,planned,
-DB16,DBSC-7,16,Query cost statistics estimation and optimization,39,core,DBMS,planned,
-DB17,DBSC-7,17,Transactions ACID schedules and serializability,40,core,DBMS,planned,
-DB18,DBSC-7,18,Locks timestamps MVCC validation and deadlocks,40;52,core,DBMS,planned,
-DB19,DBSC-7,19,Logging recovery checkpoints undo redo and backups,41,core,DBMS,planned,
-DB20,DBSC-7,20,Centralized client-server parallel and distributed architecture,59;60,core,DBMS,planned,
-DB21,DBSC-7,21,Parallel distributed storage partitioning and replication,59;60,core,DBMS,planned,
-DB22,DBSC-7,22,Parallel distributed query data movement and joins,BX-DB-3,extension,DBMS,planned,
-DB23,DBSC-7,23,Distributed transaction coordination and failure,BX-DB-3,extension,DBMS,planned,
-DB24,DBSC-7,24,Advanced index structures and access methods,BX-DB-4,extension,DBMS,planned,
-DB25,DBSC-7,25,Advanced application data and transaction patterns,BX-DB-1,extension,DBMS,planned,
-DB26,DBSC-7,26,Blockchain data trust consensus and database comparison,BX-DB-5,extension,DBMS,planned,
-DB27,DBSC-7,27,Formal relational query languages,BX-DB-4,extension,DBMS,planned,
+DB08,DBSC-7,8,Complex structured semi-structured and temporal values,BX-DB-1,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB09,DBSC-7,9,Application access transactions authorization and parameterization,40;80,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB10,DBSC-7,10,Big-data storage and processing models,BX-DB-2,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB11,DBSC-7,11,Data analysis aggregation and analytical pipelines,BX-DB-2,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB12,DBSC-7,12,Physical storage reliability and I/O,38,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB13,DBSC-7,13,Records pages buffers and data layouts,38;39,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB14,DBSC-7,14,Ordered hashing composite and covering indexes,38;61,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB15,DBSC-7,15,Relational operators join algorithms and execution,39,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB16,DBSC-7,16,Query cost statistics estimation and optimization,39,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB17,DBSC-7,17,Transactions ACID schedules and serializability,40,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB18,DBSC-7,18,Locks timestamps MVCC validation and deadlocks,40;52,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB19,DBSC-7,19,Logging recovery checkpoints undo redo and backups,41,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB20,DBSC-7,20,Centralized client-server parallel and distributed architecture,59;60,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB21,DBSC-7,21,Parallel distributed storage partitioning and replication,59;60,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB22,DBSC-7,22,Parallel distributed query data movement and joins,BX-DB-3,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB23,DBSC-7,23,Distributed transaction coordination and failure,BX-DB-3,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB24,DBSC-7,24,Advanced index structures and access methods,BX-DB-4,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB25,DBSC-7,25,Advanced application data and transaction patterns,BX-DB-1,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB26,DBSC-7,26,Blockchain data trust consensus and database comparison,BX-DB-5,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB27,DBSC-7,27,Formal relational query languages,BX-DB-4,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
 DB28,DBSC-7,28,Advanced dependencies relational design and decomposition,BX-DB-4,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
-DB29,DBSC-7,29,Object databases identity relationships and query models,BX-DB-5,extension,DBMS,planned,
-DB30,DBSC-7,30,XML structure query and storage,BX-DB-5,extension,DBMS,planned,
-DB31,DBSC-7,31,Information retrieval indexes ranking and query evaluation,BX-DB-5;92,extension,DBMS,planned,
-DB32,DBSC-7,32,PostgreSQL case-study slot via current official docs,36;39;40;41,core,DBMS,planned,
+DB29,DBSC-7,29,Object databases identity relationships and query models,BX-DB-5,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB30,DBSC-7,30,XML structure query and storage,BX-DB-5,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB31,DBSC-7,31,Information retrieval indexes ranking and query evaluation,BX-DB-5;92,extension,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
+DB32,DBSC-7,32,PostgreSQL case-study slot via current official docs,36;39;40;41,core,DBMS,introduced,sessions/2026-11-30-dbms-compressed-pass.md
 OO01,Java2-theme,types,Types expressions scope control flow and methods,1;2,core,OOP,planned,
 OO02,Java2-theme,arrays-strings,Arrays strings text and collection contracts,4;10;11,core,OOP,planned,
 OO03,Java2-theme,encapsulation,Classes fields constructors access and invariants,3;5;8,core,OOP,planned,

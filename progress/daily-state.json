@@ -21,8 +21,8 @@
   },
   "compressed_study_sequence": {
     "status": "in_progress",
-    "active_item": "DBMS complete pass",
-    "active_block": "Block 4 - Complex data, applications, analytics, and big data",
+    "active_item": "Azure AI Search interview pass",
+    "active_block": "Block 1 - Search foundations",
     "total_minutes": 720,
     "order": [
       {
