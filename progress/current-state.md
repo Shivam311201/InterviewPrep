@@ -9,7 +9,7 @@ Use the Git history and verified remote branch to establish publication status.
 
 ## Resume here: active tracks and compressed sequence
 
-### Ten-hour compressed sequence
+### Twelve-hour compressed sequence
 
 The learner requested a no-topic-skipped DBMS pass constrained to four hours,
 followed by one hour of Azure AI Search. The
@@ -47,11 +47,20 @@ storage semantics, dispatch and generics, garbage collection, managed leaks,
 deterministic cleanup, exceptions, async/threading, memory visibility, and
 runtime diagnosis.
 
-The full compressed sequence is therefore ten hours: 240 minutes DBMS, 60
+The technical sequence is ten hours: 240 minutes DBMS, 60
 minutes Azure AI Search, 120 minutes OS persistence, 60 minutes Computer
 Networks, and 120 minutes programming/runtime fundamentals. Every block is
-planned, not started, and remains exposure until its outputs and assessments
-exist.
+exposure until its outputs and assessments exist.
+
+Finish with the
+[two-hour resume topic revision pass](../study-plan/resume-topic-revision-two-hour-pass.md).
+It uses the latest tracker-backed resume to revise and defend the actual
+architecture, mechanisms, metrics, trade-offs, ownership boundaries, failure
+modes, and likely follow-ups behind every experience bullet and technical skill.
+The complete sequence is therefore twelve hours / 720 minutes.
+
+The DBMS pass is now active at Block 1. All later compressed blocks remain
+planned and not started.
 
 OSTEP Chapter 33 remains active. Close Chapters 33–34 before treating Chapter 35
 as the next in-order book chapter; the persistence plan does not silently skip

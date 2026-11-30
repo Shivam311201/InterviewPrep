@@ -20,8 +20,10 @@
     "policy": "Validate, commit, push, and verify routine study-state updates after each session. Permission applies only to this repository; report publication failures explicitly."
   },
   "compressed_study_sequence": {
-    "status": "planned",
-    "total_minutes": 600,
+    "status": "in_progress",
+    "active_item": "DBMS complete pass",
+    "active_block": "Block 1 - Foundations and relational model",
+    "total_minutes": 720,
     "order": [
       {
         "topic": "DBMS complete pass",
@@ -50,6 +52,12 @@
         "minutes": 120,
         "runtime": "C#/.NET",
         "plan": "study-plan/programming-runtime-fundamentals-two-hour-pass.md"
+      },
+      {
+        "topic": "Resume topic revision and defense",
+        "minutes": 120,
+        "source": "Latest tracker-backed resume",
+        "plan": "study-plan/resume-topic-revision-two-hour-pass.md"
       }
     ]
   },
