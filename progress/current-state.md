@@ -9,6 +9,14 @@ Use the Git history and verified remote branch to establish publication status.
 
 ## Resume here: two active tracks
 
+### DBMS compressed complete pass
+
+The learner requested a no-topic-skipped DBMS pass constrained to roughly five
+hours. The [five-hour complete-pass plan](../study-plan/dbms-five-hour-complete-pass.md)
+covers every DBMS ledger unit, with timed outputs and checkpoints. It is not yet
+started and does not replace the full daily roadmap, runnable SQL experiments,
+assessment, or delayed recall.
+
 ### SWE Day 4, generics
 
 The last lesson introduced reusable generic classes, `Storage<T>`, type safety
