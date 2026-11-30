@@ -17,6 +17,12 @@ covers every DBMS ledger unit, with timed outputs and checkpoints. It is not yet
 started and does not replace the full daily roadmap, runnable SQL experiments,
 assessment, or delayed recall.
 
+After that pass, continue with the
+[search-engine internals and Azure AI Search module](../study-plan/search-internals-azure-ai-search.md).
+It uses Elasticsearch/Lucene as the transparent internals reference and Azure
+AI Search as the managed Microsoft implementation track. The systems are not
+treated as interchangeable. This extension is planned, not started.
+
 ### SWE Day 4, generics
 
 The last lesson introduced reusable generic classes, `Storage<T>`, type safety
