@@ -1,4 +1,4 @@
-# DBMS complete-pass plan — 5 hours
+# DBMS complete-pass plan — 4 hours
 
 **Purpose:** one compressed interview-preparation pass across every DBMS unit in
 the book ledger. No topic is omitted, but this is exposure and consolidation,
@@ -16,12 +16,12 @@ database is unavailable.
   checkpoint without notes.
 - Do not spend extra time perfecting one topic; record the gap and continue so
   every unit is covered.
-- Take one 10-minute break after Block 4 and one 5-minute break after Block 7.
-- Total focused study: 4 hours 45 minutes. Breaks: 15 minutes.
+- Take one 10-minute break after Block 4.
+- Total focused study: 3 hours 50 minutes. Break: 10 minutes.
 
 ## Block 1 — Foundations and relational model
 
-**Time:** 00:00–00:15 (15 minutes)  
+**Time:** 00:00–00:10 (10 minutes)  
 **Book units:** DB01, DB02
 
 - Why databases exist; abstraction, durability, concurrency, integrity.
@@ -38,7 +38,7 @@ foreign key is not merely an index.
 
 ## Block 2 — SQL end to end
 
-**Time:** 00:15–00:50 (35 minutes)  
+**Time:** 00:10–00:40 (30 minutes)  
 **Book units:** DB03, DB04, DB05
 
 - DDL: tables, constraints, defaults, generated values.
@@ -59,7 +59,7 @@ with `NULL`, and ordinary aggregation from window aggregation.
 
 ## Block 3 — Data modeling and normalization
 
-**Time:** 00:50–01:20 (30 minutes)  
+**Time:** 00:40–01:05 (25 minutes)  
 **Book units:** DB06, DB07, DB28
 
 - Entities, attributes, relationships, cardinality, participation, weak entities.
@@ -78,7 +78,7 @@ dependencies.
 
 ## Block 4 — Complex data, applications, analytics, and big data
 
-**Time:** 01:20–01:40 (20 minutes)  
+**Time:** 01:05–01:20 (15 minutes)  
 **Book units:** DB08, DB09, DB10, DB11, DB25
 
 - Structured, semi-structured, JSON/XML, temporal, and spatial values.
@@ -94,11 +94,11 @@ dependencies.
 **Checkpoint:** explain why an ORM does not remove the need to understand SQL,
 indexes, transactions, or query plans.
 
-**Break:** 01:40–01:50 (10 minutes)
+**Break:** 01:20–01:30 (10 minutes)
 
 ## Block 5 — Storage and physical layout
 
-**Time:** 01:50–02:15 (25 minutes)  
+**Time:** 01:30–01:50 (20 minutes)  
 **Book units:** DB12, DB13
 
 - Disks/SSDs, pages/blocks, sequential versus random I/O.
@@ -115,7 +115,7 @@ filesystem block.
 
 ## Block 6 — Indexes and access methods
 
-**Time:** 02:15–02:40 (25 minutes)  
+**Time:** 01:50–02:10 (20 minutes)  
 **Book units:** DB14, DB24
 
 - Ordered versus hash indexes.
@@ -135,7 +135,7 @@ not generally replace an index on `b`.
 
 ## Block 7 — Query execution and optimization
 
-**Time:** 02:40–03:10 (30 minutes)  
+**Time:** 02:10–02:35 (25 minutes)  
 **Book units:** DB15, DB16
 
 - Scan, selection, projection, sorting, aggregation.
@@ -152,11 +152,9 @@ trace one physical plan.
 **Checkpoint:** explain why a logically equivalent query can have a radically
 different execution cost.
 
-**Break:** 03:10–03:15 (5 minutes)
-
 ## Block 8 — Transactions and concurrency control
 
-**Time:** 03:15–03:45 (30 minutes)  
+**Time:** 02:35–03:00 (25 minutes)  
 **Book units:** DB17, DB18
 
 - ACID and transaction states.
@@ -177,7 +175,7 @@ strict 2PL.
 
 ## Block 9 — Logging, recovery, and durability
 
-**Time:** 03:45–04:00 (15 minutes)  
+**Time:** 03:00–03:15 (15 minutes)  
 **Book unit:** DB19
 
 - Failure classes.
@@ -196,7 +194,7 @@ page and before reporting commit.
 
 ## Block 10 — Architecture, parallelism, and distribution
 
-**Time:** 04:00–04:25 (25 minutes)  
+**Time:** 03:15–03:35 (20 minutes)  
 **Book units:** DB20, DB21, DB22, DB23
 
 - Centralized, client-server, shared-memory/disk/nothing architectures.
@@ -214,7 +212,7 @@ from two-phase commit.
 
 ## Block 11 — Remaining extensions and PostgreSQL synthesis
 
-**Time:** 04:25–04:45 (20 minutes)  
+**Time:** 03:35–03:50 (15 minutes)  
 **Book units:** DB26, DB27, DB29, DB30, DB31, DB32
 
 - Blockchain databases and trust/consensus comparison.
@@ -233,7 +231,7 @@ do not select a database by popularity alone.
 
 ## Final ten-minute oral pass
 
-**Time:** 04:45–05:00 (15 minutes)
+**Time:** 03:50–04:00 (10 minutes)
 
 Explain without notes:
 

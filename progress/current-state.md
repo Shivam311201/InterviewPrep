@@ -11,17 +11,20 @@ Use the Git history and verified remote branch to establish publication status.
 
 ### DBMS compressed complete pass
 
-The learner requested a no-topic-skipped DBMS pass constrained to roughly five
-hours. The [five-hour complete-pass plan](../study-plan/dbms-five-hour-complete-pass.md)
+The learner requested a no-topic-skipped DBMS pass constrained to four hours,
+followed by one hour of Azure AI Search. The
+[four-hour complete-pass plan](../study-plan/dbms-four-hour-complete-pass.md)
 covers every DBMS ledger unit, with timed outputs and checkpoints. It is not yet
 started and does not replace the full daily roadmap, runnable SQL experiments,
 assessment, or delayed recall.
 
 After that pass, continue with the
 [search-engine internals and Azure AI Search module](../study-plan/search-internals-azure-ai-search.md).
-It uses Elasticsearch/Lucene as the transparent internals reference and Azure
-AI Search as the managed Microsoft implementation track. The systems are not
-treated as interchangeable. This extension is planned, not started.
+This is a one-hour Azure AI Search interview pass with only the minimum
+transferable search-engine internals needed to reason about indexing and
+retrieval. It does not include a separate Elasticsearch course, and the two
+products are not treated as interchangeable. This extension is planned, not
+started.
 
 ### SWE Day 4, generics
 
