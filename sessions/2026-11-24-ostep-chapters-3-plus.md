@@ -710,3 +710,30 @@ mutex.
 The code and answered review were instructor-provided and were not compiled or
 independently explained by the learner. The learner marked Chapter 32 done on
 29 November 2026.
+
+## Chapter 33 — Event-based Concurrency
+
+**Status:** in progress. No independent implementation, formal assessment,
+compiled program, or delayed-retention result exists.
+
+Introduced a single-threaded event loop, readiness APIs such as
+`select`/`poll`/`epoll`/`kqueue`, callback execution, why blocking a handler
+stalls the loop, explicit request state across asynchronous operations,
+offloading unavoidable blocking work to worker threads, and the multicore
+trade-offs of one event loop.
+
+Follow-up crawler examples compared a robust shared-frontier worker pool using
+a condition variable and active-worker count with a simpler version whose idle
+workers exit when the queue is temporarily empty. The learner correctly noted
+that the remaining worker can continue crawling, so the simple version can
+remain correct while losing parallelism. A level-synchronous BFS alternative
+processed each depth in parallel and joined all workers before advancing,
+simplifying termination at the cost of waiting for the slowest URL per level.
+None of the crawler code was compiled or independently implemented.
+
+A concurrency/design detour translated a Java-style lazy Logger Singleton to
+C++. Initial responses overcomplicated construction with condition variables
+and a mutex on every access. The corrected practical solution used a
+function-local static (Meyers Singleton), whose initialization is thread-safe
+since C++11 and which does not serialize later access merely to retrieve the
+instance. This was an instructor correction, not an independent implementation.

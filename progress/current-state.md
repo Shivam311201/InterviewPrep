@@ -1,6 +1,6 @@
 # Current preparation state
 
-**Reconciled:** 29 November 2026, from the active thread of the shared ChatGPT
+**Reconciled:** 30 November 2026, from the active thread of the shared ChatGPT
 conversation, the follow-up CLI study sessions, and repository baseline
 `864ce0e9b2298f92ee803111e1518a43f891242f`.
 The migration was prepared locally. On 1 November 2026, the learner authorized
@@ -84,7 +84,9 @@ recall instead of restarting their entire assessment.
 - **Day 4 remaining:** boxing answer, CLR generic behavior, delegates, events,
   exceptions, collections, LINQ/iteration, component implementation/tests, assessment.
 - **OS books:** OSTEP 1–32 and Semaphores 1–2 are introduced only; OSTEP 33 is
-  active. Finish OSTEP first. Additional multilevel page-table and TLB
+  active. Its event-loop lesson has follow-ups on multithreaded and level-based
+  BFS web crawlers, worker termination, and thread-safe Singleton initialization.
+  Finish OSTEP first. Additional multilevel page-table and TLB
   translation problems were reviewed with supplied solutions; this was not an
   independent assessment. Semaphores Chapter 3 is paused after
   signaling/rendezvous; no implementation, independent assessment, or

@@ -1,6 +1,6 @@
 # Day-by-day progress
 
-**Reconciled:** 29 November 2026. **Active SWE unit:** Day 4; generic boxing
+**Reconciled:** 30 November 2026. **Active SWE unit:** Day 4; generic boxing
 exercise unanswered. **Active book unit:** OSTEP Chapter 33.
 
 Study days are curriculum positions, not calendar dates. All 112 positions are
@@ -34,6 +34,12 @@ Chapter 32 was taught and marked introduced; Chapter 33 is active. Additional
 multilevel page-table
 and TLB translation problems with supplied solutions were reviewed; no
 independent assessment result was produced.
+
+Chapter 33 follow-ups compared a single-threaded event loop with a shared-queue
+multithreaded crawler and a level-synchronous BFS crawler. They also corrected
+overcomplicated Singleton synchronization: C++ function-local static
+initialization is the preferred thread-safe solution; condition variables are
+not needed merely to construct one instance.
 Finish all OSTEP
 chapters in order before returning to Semaphores Chapter 3, which is paused after
 signaling/rendezvous. These units have no independent assessment, implementation,

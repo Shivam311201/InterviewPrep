@@ -77,7 +77,9 @@ and marked introduced; Chapter 26 was taught and marked introduced; Chapter 27
 was taught and marked introduced; Chapter 28 was taught and marked introduced;
 Chapter 29 was taught and marked introduced; Chapter 30 was taught and marked
 introduced; Chapter 31 was taught and marked introduced; Chapter 32 was taught
-and marked introduced; Chapter 33 is active. Additional
+and marked introduced; Chapter 33 is active, with follow-ups on event loops,
+multithreaded/BFS crawler coordination, and thread-safe Singleton initialization.
+Additional
 multilevel page-table and TLB translation
 problems were reviewed with supplied solutions before continuing; this was not
 an independent assessment.

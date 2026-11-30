@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-29",
+  "updated_on": "2026-11-30",
   "timezone": "+05:30",
   "baseline_commit": "864ce0e9b2298f92ee803111e1518a43f891242f",
   "source_chat": "https://chatgpt.com/share/6ae715c6-f104-83ee-ab7a-34752f6464fd",
@@ -28,7 +28,7 @@
     "source_message": "cli-2026-11-01-generics-follow-up"
   },
   "book_track": {
-    "updated_on": "2026-11-29",
+    "updated_on": "2026-11-30",
     "sequence": "Finish OSTEP Chapters 1-50 in order, then resume Little Book of Semaphores from Chapter 3.",
     "assessment_mode": "Include quizzes with answers; learner signals chapter completion by saying done.",
     "active_book": "OSTEP-0.90",

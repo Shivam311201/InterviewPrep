@@ -1,6 +1,6 @@
 # Revision queue
 
-**Reconciled:** 29 November 2026. Dates below are recall targets, not proof that a
+**Reconciled:** 30 November 2026. Dates below are recall targets, not proof that a
 review happened. Past targets without a linked result are pending verification.
 A correct short answer needs a follow-up explanation before closing a gap.
 
@@ -29,6 +29,8 @@ Preserve old scorecard evidence and add a dated outcome after each actual attemp
 | R18 | Trace a C++ bounded queue using `notEmpty` and `notFull`; explain predicates, Mesa semantics, `unique_lock`, and `notify_one` versus `notify_all` | High | 28 Nov Chapter 30; C++-first explanation and answered review, no independent assessment | 29 Nov, 30 Nov, 2 Dec, 6 Dec, 13 Dec, 29 Dec 2026 | Introduced; independent recall not yet attempted |
 | R19 | Implement and compare C++20 binary/counting semaphore patterns: ordering, multiplex, bounded buffer, readers-writers, and deadlock-free dining philosophers | High | 28–29 Nov Chapter 31; supplied code and multiple follow-up clarifications, no compiled or independent result | 30 Nov, 1 Dec, 3 Dec, 7 Dec, 14 Dec, 30 Dec 2026 | Introduced with clarification; independent implementation pending |
 | R20 | Distinguish atomicity/order violations, deadlock, livelock, and starvation; apply the four deadlock conditions and global lock ordering | High | 29 Nov Chapter 32; C++ examples and answered review, no independent assessment | 30 Nov, 1 Dec, 3 Dec, 7 Dec, 14 Dec, 30 Dec 2026 | Introduced; independent recall not yet attempted |
+| R21 | Compare event loops, shared-frontier multithreaded crawlers, condition-variable worker pools, and level-synchronous BFS termination | Medium | 29 Nov Chapter 33 follow-ups; instructor-provided C++ sketches and corrections, no compiled or independent result | 30 Nov, 1 Dec, 3 Dec, 7 Dec, 14 Dec, 30 Dec 2026 | Introduced with clarification; independent implementation pending |
+| R22 | Implement a thread-safe C++ Singleton without unnecessary synchronization; explain local-static initialization versus locking every access | Medium | 29 Nov concurrency/design detour; several overcomplicated alternatives corrected to a Meyers Singleton | 30 Nov, 1 Dec, 3 Dec, 7 Dec, 14 Dec, 30 Dec 2026 | Introduced with clarification; independent implementation pending |
 
 ## Review result format
 
