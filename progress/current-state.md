@@ -7,9 +7,9 @@ The migration was prepared locally. On 1 November 2026, the learner authorized
 committing/pushing it and ongoing study-state check-ins for this repository.
 Use the Git history and verified remote branch to establish publication status.
 
-## Resume here: two active tracks
+## Resume here: active tracks and compressed sequence
 
-### DBMS compressed complete pass
+### Ten-hour compressed sequence
 
 The learner requested a no-topic-skipped DBMS pass constrained to four hours,
 followed by one hour of Azure AI Search. The
@@ -25,6 +25,37 @@ transferable search-engine internals needed to reason about indexing and
 retrieval. It does not include a separate Elasticsearch course, and the two
 products are not treated as interchangeable. This extension is planned, not
 started.
+
+After those five hours, continue with the
+[two-hour OSTEP persistence pass](../study-plan/ostep-persistence-two-hour-pass.md).
+It covers the complete persistence section, Chapters 35–45, in exactly 120
+focused minutes: devices, disks, RAID, files and directories, filesystem
+implementation, FFS, crash consistency, LFS, integrity, and synthesis. This
+plan is not started and does not mark any persistence chapter introduced.
+
+Finish with the
+[one-hour Computer Networks pass](../study-plan/computer-networks-one-hour-pass.md).
+It covers layering, local delivery, IP/subnets/routing/NAT, DNS, TCP/UDP,
+HTTP/TLS, proxies/load balancers, and one end-to-end secure URL trace. The
+networking hour is planned, not started, and does not replace the roadmap's
+later practice, assessment, or delayed recall.
+
+Then finish with the
+[two-hour programming and runtime fundamentals pass](../study-plan/programming-runtime-fundamentals-two-hour-pass.md).
+It uses C#/.NET as the concrete runtime to cover compilation and JIT, type and
+storage semantics, dispatch and generics, garbage collection, managed leaks,
+deterministic cleanup, exceptions, async/threading, memory visibility, and
+runtime diagnosis.
+
+The full compressed sequence is therefore ten hours: 240 minutes DBMS, 60
+minutes Azure AI Search, 120 minutes OS persistence, 60 minutes Computer
+Networks, and 120 minutes programming/runtime fundamentals. Every block is
+planned, not started, and remains exposure until its outputs and assessments
+exist.
+
+OSTEP Chapter 33 remains active. Close Chapters 33–34 before treating Chapter 35
+as the next in-order book chapter; the persistence plan does not silently skip
+or complete them.
 
 ### SWE Day 4, generics
 

@@ -25,10 +25,17 @@ database is unavailable.
 **Book units:** DB01, DB02
 
 - Why databases exist; abstraction, durability, concurrency, integrity.
+- File processing versus a DBMS: redundancy, consistency, sharing, security,
+  recovery, and data independence.
 - DBMS architecture: users, applications, query processor, storage manager.
+- Physical, logical, and view schemas; physical and logical data independence.
+- Centralized/client-server environments and DBMS classification by data model,
+  users, distribution, and workload.
+- Presentation/application/database three-tier architecture.
 - Relations, tuples, attributes, domains, schemas, instances.
 - Superkeys, candidate keys, primary keys, foreign keys.
 - Integrity constraints and relational-algebra purpose.
+- Codd's rules as relational-system principles, not a memorized product score.
 
 **Output:** one schema with primary/foreign keys and three relational-algebra
 operations.
@@ -42,8 +49,14 @@ foreign key is not merely an index.
 **Book units:** DB03, DB04, DB05
 
 - DDL: tables, constraints, defaults, generated values.
+- Constraint violations and `RESTRICT`/`CASCADE`/`SET NULL`-style actions.
 - DML: insert, update, delete.
+- DQL/DCL/TCL vocabulary; `GRANT`, `REVOKE`, `COMMIT`, `ROLLBACK`, and
+  `SAVEPOINT`.
+- `DELETE` versus `TRUNCATE` versus `DROP`.
 - Selection, projection, joins, grouping, aggregation, `HAVING`.
+- `DISTINCT`, ordering, pagination with `LIMIT`/`OFFSET`, and logical SQL query
+  processing order.
 - `NULL` and three-valued logic.
 - Subqueries, correlated subqueries, `EXISTS`, set operations.
 - Views, materialized-view concept, CTEs, recursive queries.
@@ -63,12 +76,16 @@ with `NULL`, and ordinary aggregation from window aggregation.
 **Book units:** DB06, DB07, DB28
 
 - Entities, attributes, relationships, cardinality, participation, weak entities.
+- Recursive relationships; EER specialization, generalization, inheritance, and
+  aggregation.
 - ER-to-relational mapping.
-- Functional dependencies, attribute closure, candidate keys.
+- Functional dependencies, attribute closure, candidate keys, equivalent FD
+  sets, and minimal/canonical covers.
 - Armstrong-style inference intuition.
-- 1NF, 2NF, 3NF, BCNF.
+- 1NF, 2NF, 3NF, BCNF, 4NF, and 5NF purpose.
 - Lossless decomposition and dependency preservation.
-- Multivalued dependencies and higher-normal-form purpose.
+- Multivalued and join dependencies.
+- Denormalization purpose and consistency/write trade-offs.
 
 **Output:** convert one ER model into tables; normalize one relation to 3NF/BCNF
 and state what dependency is lost or preserved.
@@ -82,6 +99,8 @@ dependencies.
 **Book units:** DB08, DB09, DB10, DB11, DB25
 
 - Structured, semi-structured, JSON/XML, temporal, and spatial values.
+- Hierarchical, network, key-value, document, wide-column, graph, object, and
+  relational model purposes and trade-offs.
 - Application access, parameterized SQL, injection prevention, ORM trade-offs.
 - Connection pooling and transaction boundaries.
 - OLTP versus OLAP.
@@ -120,7 +139,7 @@ filesystem block.
 
 - Ordered versus hash indexes.
 - Dense/sparse, clustered/nonclustered, primary/secondary indexes.
-- B+ tree search, insertion, splitting, deletion, and range scans.
+- B-tree versus B+ tree; search, insertion, splitting, deletion, and range scans.
 - Hashing, buckets, overflow, dynamic hashing purpose.
 - Composite-index left-prefix behavior.
 - Covering indexes and index-only scans.
@@ -142,6 +161,7 @@ not generally replace an index on `b`.
 - Nested-loop, block nested-loop, index nested-loop, hash, and merge joins.
 - Pipelining versus materialization.
 - Logical rewriting and physical-plan selection.
+- Heuristic/rule-based versus cost-based optimization.
 - Cardinality/selectivity estimates, statistics, histograms.
 - Cost models and join-order explosion.
 - Reading `EXPLAIN`/`EXPLAIN ANALYZE`.
@@ -159,12 +179,14 @@ different execution cost.
 
 - ACID and transaction states.
 - Schedules, conflicts, serial and conflict-serializable execution.
+- Conflict versus view serializability.
 - Precedence graphs.
 - Recoverability, cascading aborts, strict schedules.
 - Shared/exclusive locks, two-phase and strict two-phase locking.
 - Lock granularity, intention locks, escalation.
 - Deadlocks: prevention, detection, timeout, victim selection.
 - Timestamp ordering, optimistic validation, MVCC.
+- Thomas write rule and when an obsolete write may be ignored.
 - Isolation levels and dirty/nonrepeatable/phantom anomalies.
 
 **Output:** build one precedence graph and classify one schedule; map each
@@ -217,6 +239,8 @@ from two-phase commit.
 
 - Blockchain databases and trust/consensus comparison.
 - Formal relational query languages: relational algebra/calculus purpose.
+- Relational-algebra unary/set/join/division operators; tuple and domain
+  relational calculus; safe versus unsafe query intuition.
 - Object databases and object-relational impedance mismatch.
 - XML structure, querying, and storage.
 - Information retrieval: inverted indexes, ranking, precision/recall.
@@ -244,3 +268,12 @@ Explain without notes:
 
 Record every answer that cannot be explained in two to four precise sentences
 as a follow-up gap. This compressed pass does not close those gaps automatically.
+
+## External curriculum reconciliation
+
+The explicit checklist also covers the conceptual topics in the Scaler DBMS
+course and TutorialsPoint DBMS tutorial. Scaler's MySQL installation and IMDB
+dataset-loading lessons are environment setup rather than DBMS concepts; use
+the plan's PostgreSQL practice database or an equivalent supplied dataset.
+Product-specific syntax differences should be checked in the selected database,
+while the mechanisms above remain the interview focus.

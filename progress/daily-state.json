@@ -19,6 +19,40 @@
     "tracked_branch": "origin/master",
     "policy": "Validate, commit, push, and verify routine study-state updates after each session. Permission applies only to this repository; report publication failures explicitly."
   },
+  "compressed_study_sequence": {
+    "status": "planned",
+    "total_minutes": 600,
+    "order": [
+      {
+        "topic": "DBMS complete pass",
+        "minutes": 240,
+        "plan": "study-plan/dbms-four-hour-complete-pass.md"
+      },
+      {
+        "topic": "Azure AI Search interview pass",
+        "minutes": 60,
+        "plan": "study-plan/search-internals-azure-ai-search.md"
+      },
+      {
+        "topic": "OSTEP persistence complete pass",
+        "minutes": 120,
+        "chapters": "35-45",
+        "plan": "study-plan/ostep-persistence-two-hour-pass.md",
+        "prerequisite": "Close active OSTEP Chapters 33-34 before advancing in book order."
+      },
+      {
+        "topic": "Computer Networks interview pass",
+        "minutes": 60,
+        "plan": "study-plan/computer-networks-one-hour-pass.md"
+      },
+      {
+        "topic": "Programming and runtime fundamentals pass",
+        "minutes": 120,
+        "runtime": "C#/.NET",
+        "plan": "study-plan/programming-runtime-fundamentals-two-hour-pass.md"
+      }
+    ]
+  },
   "next_prompt": {
     "day": 4,
     "topic": "Generic value-type storage and boxing",
