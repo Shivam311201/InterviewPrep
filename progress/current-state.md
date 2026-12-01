@@ -1,6 +1,6 @@
 # Current preparation state
 
-**Reconciled:** 30 November 2026, from the active thread of the shared ChatGPT
+**Reconciled:** 1 December 2026, from the active thread of the shared ChatGPT
 conversation, the follow-up CLI study sessions, and repository baseline
 `864ce0e9b2298f92ee803111e1518a43f891242f`.
 The migration was prepared locally. On 1 November 2026, the learner authorized
@@ -21,11 +21,19 @@ SQL experiments and delayed recall remain open.
 
 After that pass, continue with the
 [search-engine internals and Azure AI Search module](../study-plan/search-internals-azure-ai-search.md).
-This is a one-hour Azure AI Search interview pass with only the minimum
-transferable search-engine internals needed to reason about indexing and
-retrieval. It does not include a separate Elasticsearch course, and the two
-products are not treated as interchangeable. This extension is planned, not
-started. Block 1, search foundations, is active.
+The original one-hour Azure AI Search outline is the ordering framework, not a
+depth ceiling. This does not include a separate Elasticsearch course, and the
+two products are not treated as interchangeable. The learner requested a
+from-scratch, interviewer-depth restart. The initial Block 1 foundations lesson
+was supplied on 1 December 2026 and remains conceptual exposure, not
+independent assessment. The learner then explicitly requested internal
+infrastructure and algorithm depth. Block 1B is active:
+Lucene-style segment/update/merge intuition, Azure partitions and replicas,
+distributed candidate generation and top-k merging, postings traversal, BM25,
+exhaustive KNN, HNSW, vector-filter modes, RRF, semantic reranking, ingestion
+contention, throttling, freshness, and recovery. Claims must distinguish
+documented Azure behavior from transferable Lucene mechanisms and architectural
+inference.
 
 After those five hours, continue with the
 [two-hour OSTEP persistence pass](../study-plan/ostep-persistence-two-hour-pass.md).
@@ -87,7 +95,7 @@ Block 11, remaining extensions and PostgreSQL synthesis, was taught and
 learner-marked done; DB26, DB27, and DB29–DB32 are introduced without
 independent assessment. All DB01–DB32 units and the final DBMS oral synthesis
 are complete as conceptual exposure. Practical work, assessment, and retention
-remain open. The compressed sequence is now active at Azure AI Search Block 1.
+remain open. The compressed sequence is now active at Azure AI Search Block 1B.
 
 OSTEP Chapter 33 remains active. Close Chapters 33–34 before treating Chapter 35
 as the next in-order book chapter; the persistence plan does not silently skip

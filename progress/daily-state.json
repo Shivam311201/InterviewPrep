@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-01",
   "timezone": "+05:30",
   "baseline_commit": "864ce0e9b2298f92ee803111e1518a43f891242f",
   "source_chat": "https://chatgpt.com/share/6ae715c6-f104-83ee-ab7a-34752f6464fd",
@@ -22,7 +22,7 @@
   "compressed_study_sequence": {
     "status": "in_progress",
     "active_item": "Azure AI Search interview pass",
-    "active_block": "Block 1 - Search foundations",
+    "active_block": "Block 1B - Engine infrastructure and retrieval algorithms",
     "total_minutes": 720,
     "order": [
       {
