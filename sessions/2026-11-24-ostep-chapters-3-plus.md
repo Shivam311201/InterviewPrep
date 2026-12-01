@@ -787,3 +787,109 @@ contexts, nonblocking progress requirements, crash tolerance, or problems whose
 state is not in one shared address space. Also distinguish expressive power
 from a correct design: predicates, invariants, `while` waits, lock discipline,
 termination, fairness, cancellation, and failure handling remain necessary.
+
+The learner then supplied a `FairSemaphore` implementation using an integer
+permit count, an internal mutex, a FIFO `deque<Waiter*>`, and one stack-local
+waiter/condition variable per blocked caller. The central direct-handoff
+mechanism is conceptually correct: `release()` removes the oldest waiter, marks
+it granted, and notifies it without incrementing the shared permit count, so a
+new caller cannot steal that reserved permit.
+
+Corrections and boundaries:
+
+- Construct it as `FairSemaphore fs(1)` for mutual exclusion; `FairSemaphore
+  fs;` does not compile because there is no default constructor.
+- FIFO means queue insertion order after acquiring the internal mutex, not
+  wall-clock call order or guaranteed OS scheduling after a grant.
+- With stack-local raw waiter pointers, notifying while still holding the mutex
+  is necessary for lifetime safety. Unlock-then-notify would require owned
+  waiter lifetime, such as `shared_ptr`.
+- Make the fast-path invariant explicit with `permits > 0 &&
+  waitQueue.empty()`, validate nonnegative initial permits, explicitly delete
+  move operations, and never destroy the semaphore while callers are waiting.
+- A granted but unscheduled thread owns the permit, which preserves no-barging
+  fairness but can cause convoying. Use an RAII permit guard around critical
+  sections so exceptions or early returns cannot leak permits.
+
+This is meaningful learner-supplied design evidence, but it was not compiled or
+stress-tested because no local C++ compiler was available.
+
+### Learner-supplied fair semaphore — reviewed version
+
+```cpp
+#include <condition_variable>
+#include <deque>
+#include <mutex>
+#include <stdexcept>
+
+class FairSemaphore {
+    struct Waiter {
+        std::condition_variable cv;
+        bool granted = false;
+    };
+
+    int permits;
+    std::mutex mtx;
+    std::deque<Waiter*> waitQueue;
+
+public:
+    explicit FairSemaphore(int initialPermits) : permits(initialPermits) {
+        if (initialPermits < 0) {
+            throw std::invalid_argument("permits cannot be negative");
+        }
+    }
+
+    FairSemaphore(const FairSemaphore&) = delete;
+    FairSemaphore& operator=(const FairSemaphore&) = delete;
+    FairSemaphore(FairSemaphore&&) = delete;
+    FairSemaphore& operator=(FairSemaphore&&) = delete;
+
+    void acquire() {
+        std::unique_lock<std::mutex> lock(mtx);
+
+        if (permits > 0 && waitQueue.empty()) {
+            --permits;
+            return;
+        }
+
+        Waiter waiter;
+        waitQueue.push_back(&waiter);
+        waiter.cv.wait(lock, [&waiter] {
+            return waiter.granted;
+        });
+    }
+
+    void release() {
+        std::unique_lock<std::mutex> lock(mtx);
+
+        if (waitQueue.empty()) {
+            ++permits;
+            return;
+        }
+
+        Waiter* next = waitQueue.front();
+        waitQueue.pop_front();
+        next->granted = true;
+
+        // Keep the lock through notification because next points to a
+        // stack-local waiter that is destroyed when acquire() returns.
+        next->cv.notify_one();
+    }
+};
+```
+
+Mutual-exclusion usage:
+
+```cpp
+FairSemaphore semaphore(1);
+
+semaphore.acquire();
+// Critical section. Use an RAII guard in production so exceptions and early
+// returns cannot skip release().
+semaphore.release();
+```
+
+The FIFO guarantee begins when a waiter acquires the internal mutex and enters
+`waitQueue`. A direct grant reserves the permit for that waiter even if the OS
+does not schedule it immediately. This prevents barging but may cause convoying.
+The semaphore must outlive all waiting callers.
