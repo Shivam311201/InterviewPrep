@@ -569,6 +569,27 @@ The worked translation and answered review were instructor-provided and do not
 constitute an independent learner assessment. The learner marked Chapter 24
 done on 28 November 2026.
 
+## Generalized interview approach for concurrency chapters
+
+**Default interview foundation: shared state + mutex + condition variable +
+correct predicate.** Treat this as a reusable monitor pattern for blocking
+shared-memory problems, not as a claim that every concurrency requirement is
+interchangeable.
+
+1. Define the shared state and invariant; protect every access with the mutex.
+2. Wait using `cv.wait(lock, predicate)` for the condition that permits progress.
+   The predicate form rechecks after wakeups, including spurious wakeups.
+3. Change the protected state under the lock, preserving the invariant.
+4. After the state change, notify the relevant waiter(s), commonly after
+   unlocking when that is safe and clear.
+5. Explain termination and wakeup conditions, fairness assumptions, and how
+   waiters make progress; account for cancellation and failure where relevant.
+
+This is the default starting point when an interview asks for a correct
+blocking shared-memory design. If the prompt explicitly requires a semaphore,
+atomic operation, or lock-free progress, use and justify that requested
+primitive instead.
+
 ## Chapter 25 — A Dialogue on Concurrency
 
 **Status:** read/taught; introduced. No independent implementation, formal
@@ -737,3 +758,32 @@ and a mutex on every access. The corrected practical solution used a
 function-local static (Meyers Singleton), whose initialization is thread-safe
 since C++11 and which does not serialize later access merely to retrieve the
 instance. This was an instructor correction, not an independent implementation.
+
+On 1 December 2026, the learner switched from the paused Azure AI Search pass
+back to completing OS. Resume Chapter 33 without repeating the already
+introduced event-loop and crawler material. Close the chapter with asynchronous
+I/O and completion notification, explicit continuation/state management,
+hidden blocking operations, multicore limitations, hybrid event/thread designs,
+and an end-to-end request trace. The learner will signal completion with
+`done`; supplied review answers are teaching evidence, not independent
+assessment.
+
+The learner then requested a fair semaphore in a producer-consumer design.
+Provide a C++20 FIFO semaphore whose `release()` transfers a permit directly
+to the oldest queued waiter, preventing newcomer barging. Use separate fair
+semaphores for empty and filled slots plus a short buffer mutex. Clarify that
+this guarantees FIFO permit grants within each waiter class, not global
+producer-versus-consumer ordering or deterministic execution after a permit is
+granted. No C++ compiler was available locally, so record the example as
+reviewed instructor-provided code, not compiled or learner-owned evidence.
+
+The learner then asked whether every concurrency problem can technically be
+solved with a condition variable, mutex, and global variable. Correct the scope:
+mutex plus condition variable plus mutex-protected shared state can express
+many blocking shared-memory synchronization patterns as a monitor, including
+semaphores, barriers, bounded buffers, readers-writers policies, and ordering.
+It is not a universal solution for distributed coordination, interrupt/signal
+contexts, nonblocking progress requirements, crash tolerance, or problems whose
+state is not in one shared address space. Also distinguish expressive power
+from a correct design: predicates, invariants, `while` waits, lock discipline,
+termination, fairness, cancellation, and failure handling remain necessary.

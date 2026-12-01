@@ -27,13 +27,18 @@ two products are not treated as interchangeable. The learner requested a
 from-scratch, interviewer-depth restart. The initial Block 1 foundations lesson
 was supplied on 1 December 2026 and remains conceptual exposure, not
 independent assessment. The learner then explicitly requested internal
-infrastructure and algorithm depth. Block 1B is active:
+infrastructure and algorithm depth. Block 1B covered:
 Lucene-style segment/update/merge intuition, Azure partitions and replicas,
 distributed candidate generation and top-k merging, postings traversal, BM25,
 exhaustive KNN, HNSW, vector-filter modes, RRF, semantic reranking, ingestion
 contention, throttling, freshness, and recovery. Claims must distinguish
 documented Azure behavior from transferable Lucene mechanisms and architectural
 inference.
+
+On 1 December 2026, after the Block 1B execution trace, the learner explicitly
+switched to completing OS. Azure AI Search is paused at Block 1B, not completed.
+The active unit is OSTEP Chapter 33 completion, followed by Chapter 34 and then
+the Chapters 35–45 persistence pass.
 
 After those five hours, continue with the
 [two-hour OSTEP persistence pass](../study-plan/ostep-persistence-two-hour-pass.md).
@@ -95,7 +100,8 @@ Block 11, remaining extensions and PostgreSQL synthesis, was taught and
 learner-marked done; DB26, DB27, and DB29–DB32 are introduced without
 independent assessment. All DB01–DB32 units and the final DBMS oral synthesis
 are complete as conceptual exposure. Practical work, assessment, and retention
-remain open. The compressed sequence is now active at Azure AI Search Block 1B.
+remain open. The compressed sequence has intentionally switched to the OSTEP
+completion track; Azure AI Search remains paused and incomplete at Block 1B.
 
 OSTEP Chapter 33 remains active. Close Chapters 33–34 before treating Chapter 35
 as the next in-order book chapter; the persistence plan does not silently skip

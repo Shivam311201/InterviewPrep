@@ -1,7 +1,9 @@
 # Day-by-day progress
 
-**Reconciled:** 30 November 2026. **Active SWE unit:** Day 4; generic boxing
-exercise unanswered. **Active book unit:** OSTEP Chapter 33.
+**Reconciled:** 1 December 2026. **Active SWE unit:** Day 4; generic boxing
+exercise unanswered. **Active book unit:** OSTEP Chapter 33, in progress.
+The compressed sequence is on the OSTEP completion track; Azure AI Search is
+paused and incomplete at Block 1B.
 
 Study days are curriculum positions, not calendar dates. All 112 positions are
 listed; every seventh day is rest/light recall. Future rows are not started even
@@ -40,6 +42,15 @@ multithreaded crawler and a level-synchronous BFS crawler. They also corrected
 overcomplicated Singleton synchronization: C++ function-local static
 initialization is the preferred thread-safe solution; condition variables are
 not needed merely to construct one instance.
+
+On 1 December, the learner switched from Azure AI Search Block 1B back to the
+OSTEP completion track. Chapter 33 remains in progress; the session record
+identifies asynchronous I/O and state management as closing work, then records
+a fair producer-consumer semaphore detour and the scope of mutex/condition-
+variable monitors. The supplied concurrency examples were reviewed, not
+compiled or independently implemented. See the updated
+[session record](../sessions/2026-11-24-ostep-chapters-3-plus.md).
+
 Finish all OSTEP
 chapters in order before returning to Semaphores Chapter 3, which is paused after
 signaling/rendezvous. These units have no independent assessment, implementation,

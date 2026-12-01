@@ -21,8 +21,8 @@
   },
   "compressed_study_sequence": {
     "status": "in_progress",
-    "active_item": "Azure AI Search interview pass",
-    "active_block": "Block 1B - Engine infrastructure and retrieval algorithms",
+    "active_item": "OSTEP completion track",
+    "active_block": "Chapter 33 completion - Event-based Concurrency",
     "total_minutes": 720,
     "order": [
       {
@@ -70,12 +70,12 @@
     "source_message": "cli-2026-11-01-generics-follow-up"
   },
   "book_track": {
-    "updated_on": "2026-11-30",
+    "updated_on": "2026-12-01",
     "sequence": "Finish OSTEP Chapters 1-50 in order, then resume Little Book of Semaphores from Chapter 3.",
     "assessment_mode": "Include quizzes with answers; learner signals chapter completion by saying done.",
     "active_book": "OSTEP-0.90",
     "next_chapter": "33",
-    "next_topic": "Event-based Concurrency",
+    "next_topic": "Complete Event-based Concurrency: asynchronous I/O, state management, and limitations",
     "current_status": "in_progress",
     "following_unit": "OSTEP-0.90 Chapter 34 - Summary Dialogue on Concurrency",
     "paused_unit": "Semaphores-2.2.2 Chapter 3 - resume at mutex and multiplex",
