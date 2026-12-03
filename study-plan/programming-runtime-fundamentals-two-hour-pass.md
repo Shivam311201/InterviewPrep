@@ -10,6 +10,8 @@ Computer Networks passes first.
 types, object layout, allocation, dispatch, garbage collection, resource
 ownership, exceptions, concurrency, and diagnostics.
 
+**Complete guide:** [all eight blocks with traces and model answers](programming-runtime-fundamentals-interview-guide.md).
+
 **Total focused study:** exactly 120 minutes.
 
 ## Block 1 — Source code to execution

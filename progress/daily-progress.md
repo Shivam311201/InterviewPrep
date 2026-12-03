@@ -1,9 +1,15 @@
 # Day-by-day progress
 
-**Reconciled:** 1 December 2026. **Active SWE unit:** Day 4; generic boxing
-exercise unanswered. **Active book unit:** OSTEP Chapter 33, in progress.
-The compressed sequence is on the OSTEP completion track; Azure AI Search is
-paused and incomplete at Block 1B.
+**Reconciled:** 4 December 2026. **Active SWE unit:** Day 4; generic boxing
+exercise unanswered. **Active book unit:** OSTEP Chapter 33, paused.
+The compressed sequence is active at programming/runtime fundamentals Block 5
+(Generational GC, LOH, and managed leaks). Blocks 1–4 were learner-marked done
+as conceptual exposure without independent assessment. The complete
+[eight-block guide](../study-plan/programming-runtime-fundamentals-interview-guide.md)
+exists; Blocks 5–8 remain unreviewed and not assessed.
+Azure AI Search is learner-marked complete as conceptual exposure. Foundations
+and Block 1B have detailed evidence; the planned Blocks 2–6 artifacts were not
+produced.
 
 Study days are curriculum positions, not calendar dates. All 112 positions are
 listed; every seventh day is rest/light recall. Future rows are not started even
@@ -32,8 +38,8 @@ Chapter 25 was taught and marked introduced; Chapter 26 was taught and marked
 introduced; Chapter 27 was taught and marked introduced; Chapter 28 was taught
 and marked introduced; Chapter 29 was taught and marked introduced; Chapter 30
 was taught and marked introduced; Chapter 31 was taught and marked introduced;
-Chapter 32 was taught and marked introduced; Chapter 33 is active. Additional
-multilevel page-table
+Chapter 32 was taught and marked introduced; Chapter 33 was active before the
+4 December programming/runtime pass and is now paused. Additional multilevel page-table
 and TLB translation problems with supplied solutions were reviewed; no
 independent assessment result was produced.
 
@@ -44,12 +50,18 @@ initialization is the preferred thread-safe solution; condition variables are
 not needed merely to construct one instance.
 
 On 1 December, the learner switched from Azure AI Search Block 1B back to the
-OSTEP completion track. Chapter 33 remains in progress; the session record
-identifies asynchronous I/O and state management as closing work, then records
-a fair producer-consumer semaphore detour and the scope of mutex/condition-
-variable monitors. The supplied concurrency examples were reviewed, not
-compiled or independently implemented. See the updated
+OSTEP completion track. Chapter 33 was in progress at that point; it was paused
+on 4 December for the programming/runtime pass. The session record identifies
+asynchronous I/O and state management as closing work, then records a fair
+producer-consumer semaphore detour and the scope of mutex/condition-variable
+monitors. The supplied concurrency examples were reviewed, not compiled or
+independently implemented. See the updated
 [session record](../sessions/2026-11-24-ostep-chapters-3-plus.md).
+
+Later on 1 December, the learner marked the current Azure AI Search interview
+pass done. This closes the pass by learner decision without claiming the
+unproduced Blocks 2–6 outputs, independent assessment, production experience,
+or retention.
 
 Finish all OSTEP
 chapters in order before returning to Semaphores Chapter 3, which is paused after

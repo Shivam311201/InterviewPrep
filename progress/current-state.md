@@ -36,9 +36,20 @@ documented Azure behavior from transferable Lucene mechanisms and architectural
 inference.
 
 On 1 December 2026, after the Block 1B execution trace, the learner explicitly
-switched to completing OS. Azure AI Search is paused at Block 1B, not completed.
-The active unit is OSTEP Chapter 33 completion, followed by Chapter 34 and then
-the Chapters 35–45 persistence pass.
+switched to completing OS and later marked the current Azure AI Search
+interview pass done. Record Azure as completed conceptual exposure by learner
+decision, not mastery. Detailed evidence exists for foundations and Block 1B;
+the planned Blocks 2–6 outputs were not individually produced. The active unit
+is OSTEP Chapter 33 completion, followed by Chapter 34 and then the Chapters
+35–45 persistence pass.
+
+On 4 December 2026, the learner requested a quick programming-fundamentals
+pass. The active compressed-sequence unit is now C#/.NET runtime fundamentals,
+Block 5, generational GC, LOH, and managed leaks. Blocks 1–4 were learner-marked
+done as conceptual exposure, without independent assessment. The complete
+[eight-block interview guide](../study-plan/programming-runtime-fundamentals-interview-guide.md)
+exists; Blocks 5–8 remain unreviewed and not assessed. OSTEP Chapter 33 is
+paused, not completed.
 
 After those five hours, continue with the
 [two-hour OSTEP persistence pass](../study-plan/ostep-persistence-two-hour-pass.md).
@@ -101,11 +112,14 @@ learner-marked done; DB26, DB27, and DB29–DB32 are introduced without
 independent assessment. All DB01–DB32 units and the final DBMS oral synthesis
 are complete as conceptual exposure. Practical work, assessment, and retention
 remain open. The compressed sequence has intentionally switched to the OSTEP
-completion track; Azure AI Search remains paused and incomplete at Block 1B.
+completion track and then, on 4 December, to the programming/runtime pass.
+Azure AI Search is learner-marked complete as conceptual exposure with the
+missing Blocks 2–6 artifacts explicitly preserved. OSTEP Chapter 33 remains
+paused and incomplete.
 
-OSTEP Chapter 33 remains active. Close Chapters 33–34 before treating Chapter 35
-as the next in-order book chapter; the persistence plan does not silently skip
-or complete them.
+OSTEP Chapter 33 remains paused and incomplete. When resuming the OSTEP book
+track, close Chapters 33–34 before treating Chapter 35 as the next in-order
+chapter; the persistence plan does not silently skip or complete them.
 
 ### SWE Day 4, generics
 
@@ -146,8 +160,8 @@ These chapters were not independently assessed, implemented, or retained.
 OSTEP Chapters 3–10 and 13–32 have been introduced; Chapter 13 also has a
 completed detailed revisit. The learner separately reported Chapters 11–12
 complete without a recorded lesson or assessment. OSTEP Chapter 33,
-*Event-based Concurrency*, is active. Continue Chapters 33–50 in order,
-then resume *The Little Book of
+*Event-based Concurrency*, is paused as of 4 December 2026; resume from Chapter
+33 and continue Chapters 33–50 in order, then resume *The Little Book of
 Semaphores* Chapter 3 at mutex/multiplex; signaling and rendezvous were already
 taught.
 

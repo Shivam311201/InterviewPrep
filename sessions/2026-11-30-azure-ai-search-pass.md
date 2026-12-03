@@ -2,13 +2,14 @@
 
 ## Status
 
-The Azure AI Search interviewer-depth pass is in progress. The original
-one-hour outline remains the ordering framework, not the depth ceiling.
+The Azure AI Search interviewer-depth pass was learner-marked complete on
+1 December 2026. The original one-hour outline was an ordering framework, not
+a depth ceiling.
 
 The four-hour DBMS conceptual pass was completed first. This module remains
 separate from Elasticsearch and does not claim production mastery.
 
-## Active resume point
+## Completion boundary
 
 The learner received the first-principles Block 1 explanation covering the
 source-of-truth boundary, denormalized search documents, field capabilities,
@@ -52,5 +53,12 @@ documents:
 - latency, recall, freshness, throttling, and observability implications.
 
 This is instructor-guided conceptual exposure. Do not mark the block assessed or
-mastered. After the learner signals `done`, advance to Block 2 index-schema
-internals and require a defensible enterprise-document schema.
+mastered.
+
+At 23:04 on 1 December 2026, the learner identified Azure AI Search as item 4
+in the remaining-plan list and marked it done. Record the current interview
+pass as complete by learner decision. Detailed evidence exists for foundations
+and the Block 1B execution trace. Blocks 2–6 were not individually completed
+with their planned schema, ingestion, retrieval-comparison, operations, and
+end-to-end design outputs, so do not claim those artifacts, production
+experience, independent assessment, or retention.
