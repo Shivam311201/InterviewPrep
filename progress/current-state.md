@@ -62,8 +62,9 @@ implicitly suspended thread stack into explicit connection/state-machine
 objects. The simplest model uses one event-loop thread to interleave short
 nonblocking steps on one core, avoiding a blocked thread and reserved stack per
 waiting connection. This does not prohibit loop-per-core designs or bounded
-workers for blocking or CPU-heavy work. Record this as clarified conceptual
-understanding only; Chapter 33 remains in progress and unassessed.
+workers for blocking or CPU-heavy work. The learner then marked Chapter 33 done.
+Record it as completed conceptual exposure only: it remains unimplemented,
+unassessed, and unretained. Chapter 34 is now active.
 
 After those five hours, continue with the
 [two-hour OSTEP persistence pass](../study-plan/ostep-persistence-two-hour-pass.md).
@@ -131,9 +132,9 @@ Azure AI Search is learner-marked complete as conceptual exposure with the
 missing Blocks 2–6 artifacts explicitly preserved. On 6 December, the sequence
 returned to OSTEP Chapter 33 for a from-the-beginning restart.
 
-OSTEP Chapter 33 is active and incomplete. Close Chapters 33–34 before treating
-Chapter 35 as the next in-order
-chapter; the persistence plan does not silently skip or complete them.
+OSTEP Chapter 33 is learner-marked complete as conceptual exposure. Chapter 34
+is active. Close Chapter 34 before treating Chapter 35 as the next in-order
+chapter; the persistence plan does not silently skip or complete it.
 
 ### SWE Day 4, generics
 
@@ -174,8 +175,9 @@ These chapters were not independently assessed, implemented, or retained.
 OSTEP Chapters 3–10 and 13–32 have been introduced; Chapter 13 also has a
 completed detailed revisit. The learner separately reported Chapters 11–12
 complete without a recorded lesson or assessment. OSTEP Chapter 33,
-*Event-based Concurrency*, was restarted from the beginning on 6 December 2026.
-Continue Chapters 33–50 in order, then resume *The Little Book of
+*Event-based Concurrency*, was restarted from the beginning on 6 December 2026
+and learner-marked done as conceptual exposure on 8 December 2026. Continue
+with Chapters 34–50 in order, then resume *The Little Book of
 Semaphores* Chapter 3 at mutex/multiplex; signaling and rendezvous were already
 taught.
 
@@ -209,8 +211,8 @@ recall instead of restarting their entire assessment.
   artifacts are not verified. Close these in the Day 6 consolidation checkpoint.
 - **Day 4 remaining:** boxing answer, CLR generic behavior, delegates, events,
   exceptions, collections, LINQ/iteration, component implementation/tests, assessment.
-- **OS books:** OSTEP 1–32 and Semaphores 1–2 are introduced only; OSTEP 33 is
-  active. Its event-loop lesson has follow-ups on multithreaded and level-based
+- **OS books:** OSTEP 1–33 and Semaphores 1–2 are introduced only; OSTEP 34 is
+  active. The Chapter 33 event-loop lesson has follow-ups on multithreaded and level-based
   BFS web crawlers, worker termination, and thread-safe Singleton initialization.
   Finish OSTEP first. Additional multilevel page-table and TLB
   translation problems were reviewed with supplied solutions; this was not an

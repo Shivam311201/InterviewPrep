@@ -734,8 +734,9 @@ independently explained by the learner. The learner marked Chapter 32 done on
 
 ## Chapter 33 — Event-based Concurrency
 
-**Status:** in progress. No independent implementation, formal assessment,
-compiled program, or delayed-retention result exists.
+**Status:** read/taught; learner-marked done on 8 December 2026; introduced.
+No independent implementation, formal assessment, compiled program, or
+delayed-retention result exists.
 
 On 6 December 2026, the learner explicitly requested restarting Chapter 33
 from the beginning. Treat the prior explanation as earlier exposure and teach
@@ -803,7 +804,9 @@ The learner then clarified the following understanding:
 
 These points are learner-clarified conceptual understanding. They are not
 evidence of mastery, an independent implementation, a formal assessment, or a
-request to mark Chapter 33 done. Chapter 33 remains in progress.
+delayed-retention result. The learner subsequently said `done` on 8 December
+2026, closing Chapter 33 as conceptual exposure. Chapter 34 is the next
+in-order unit.
 
 Introduced a single-threaded event loop, readiness APIs such as
 `select`/`poll`/`epoll`/`kqueue`, callback execution, why blocking a handler

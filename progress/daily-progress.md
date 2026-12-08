@@ -1,8 +1,9 @@
 # Day-by-day progress
 
 **Reconciled:** 8 December 2026. **Active SWE unit:** Day 4; generic boxing
-exercise unanswered. **Active book unit:** OSTEP Chapter 33, restarted from the
-beginning. The programming/runtime pass is paused at Block 5 (Generational GC,
+exercise unanswered. **Active book unit:** OSTEP Chapter 34. Chapter 33 was
+learner-marked done as conceptual exposure on 8 December. The
+programming/runtime pass is paused at Block 5 (Generational GC,
 LOH, and managed leaks). Blocks 1–4 were learner-marked done as conceptual
 exposure without independent assessment. The complete
 [eight-block guide](../study-plan/programming-runtime-fundamentals-interview-guide.md)
@@ -57,8 +58,9 @@ explicitly in connection objects, request buffers, phases, and offsets without
 a dedicated blocked thread. The benefit is lower per-waiting-connection stack
 and scheduler overhead, paid for with manual phase, partial-I/O, cleanup, and
 lifetime management. The learner also distinguished the one-thread/one-core
-teaching model from real loop-per-core and bounded-worker designs. This is
-clarified conceptual understanding, not independent assessment or completion.
+teaching model from real loop-per-core and bounded-worker designs. The learner then marked Chapter 33 done. This closes the
+teaching pass as conceptual exposure, not independent implementation,
+assessment, mastery, or retained knowledge. Chapter 34 is next.
 
 On 1 December, the learner switched from Azure AI Search Block 1B back to the
 OSTEP completion track. Chapter 33 was in progress at that point; it was paused
