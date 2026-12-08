@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-04",
+  "updated_on": "2026-12-08",
   "timezone": "+05:30",
   "baseline_commit": "864ce0e9b2298f92ee803111e1518a43f891242f",
   "source_chat": "https://chatgpt.com/share/6ae715c6-f104-83ee-ab7a-34752f6464fd",
@@ -21,8 +21,8 @@
   },
   "compressed_study_sequence": {
     "status": "in_progress",
-    "active_item": "Programming and runtime fundamentals pass",
-    "active_block": "Block 5 - Generational GC, LOH, and managed leaks",
+    "active_item": "OSTEP completion track",
+    "active_block": "Chapter 33 clarification - explicit per-request state and event-loop trade-offs",
     "total_minutes": 720,
     "order": [
       {
@@ -56,7 +56,7 @@
         "runtime": "C#/.NET",
         "plan": "study-plan/programming-runtime-fundamentals-two-hour-pass.md",
         "guide": "study-plan/programming-runtime-fundamentals-interview-guide.md",
-        "status": "in_progress",
+        "status": "paused_at_block_5",
         "evidence": "sessions/2026-12-04-programming-runtime-pass.md"
       },
       {
@@ -76,13 +76,13 @@
     "source_message": "cli-2026-11-01-generics-follow-up"
   },
   "book_track": {
-    "updated_on": "2026-12-01",
+    "updated_on": "2026-12-08",
     "sequence": "Finish OSTEP Chapters 1-50 in order, then resume Little Book of Semaphores from Chapter 3.",
     "assessment_mode": "Include quizzes with answers; learner signals chapter completion by saying done.",
     "active_book": "OSTEP-0.90",
     "next_chapter": "33",
-    "next_topic": "Complete Event-based Concurrency: asynchronous I/O, state management, and limitations",
-    "current_status": "paused_by_programming_runtime_pass",
+    "next_topic": "Continue Chapter 33 from clarified state ownership: trace one connection through nonblocking partial I/O, cleanup, and blocking-work offload",
+    "current_status": "in_progress_clarified_conceptual_understanding_not_assessed",
     "following_unit": "OSTEP-0.90 Chapter 34 - Summary Dialogue on Concurrency",
     "paused_unit": "Semaphores-2.2.2 Chapter 3 - resume at mutex and multiplex",
     "evidence": "sessions/2026-11-24-ostep-chapters-3-plus.md",

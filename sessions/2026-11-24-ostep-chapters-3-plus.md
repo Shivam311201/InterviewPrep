@@ -737,6 +737,74 @@ independently explained by the learner. The learner marked Chapter 32 done on
 **Status:** in progress. No independent implementation, formal assessment,
 compiled program, or delayed-retention result exists.
 
+On 6 December 2026, the learner explicitly requested restarting Chapter 33
+from the beginning. Treat the prior explanation as earlier exposure and teach
+the chapter again mechanism-first: motivation, event-loop structure, readiness
+APIs, nonblocking and partial I/O, asynchronous disk I/O, explicit request
+state/manual stack management, hidden blocking, backpressure, multicore/hybrid
+designs, failure modes, and interview follow-ups. Include supplied review
+answers; do not mark the chapter complete until the learner says `done`.
+
+The restarted lesson supplied:
+
+- the contrast between thread-per-request and event-driven concurrency;
+- the run-to-completion event-loop invariant;
+- readiness notification versus operation completion;
+- nonblocking descriptors, `EAGAIN`, partial reads/writes, framing, and
+  level-triggered versus edge-triggered responsibilities;
+- asynchronous disk I/O and bounded worker-pool fallback;
+- manual stack management through explicit per-request state machines;
+- backpressure, bounded queues, fairness, timeouts, cancellation, and stale
+  completion protection;
+- hidden blocking and CPU-heavy handler hazards;
+- one-loop, loop-per-core, and event-loop-plus-worker designs;
+- an end-to-end file-serving request trace and supplied interview answers.
+
+This restart remains instructor-provided conceptual exposure. Chapter 33 is not
+independently implemented, assessed, retained, or learner-marked complete.
+
+On 8 December 2026, the learner reported that the restarted Chapter 33 lesson
+was still difficult and not understood. Do not advance to Chapter 34. Re-explain
+Chapter 33 from a single concrete web-server example, separating:
+
+1. concurrency from parallelism;
+2. blocking thread-per-request execution from one event-loop thread;
+3. readiness notification from actual reads/writes and completion;
+4. partial I/O from complete application messages;
+5. automatic thread-stack state from explicit event-driven request state;
+6. network nonblocking I/O from potentially blocking disk/database/DNS work;
+7. responsiveness from capacity/backpressure;
+8. a single event loop from multicore hybrid designs.
+
+Treat edge-triggering, stale completions, and worker-pool details as later
+extensions after the learner can trace one connection. This clarification is
+new teaching evidence, not completion or assessment.
+
+The learner then clarified the following understanding:
+
+- Event-driven concurrency does not eliminate per-request state. It replaces
+  implicit continuation state in a thread's call stack, local variables,
+  current instruction, and blocked-thread record with explicit connection
+  objects, request buffers, phases, and offsets.
+- The benefit is not "no state." It is avoiding one blocked thread and a full
+  reserved stack per waiting connection, reducing scheduler work and context
+  switching. The trade-off is that application code must explicitly manage
+  phases, partial I/O, cleanup, and object lifetime.
+- In the simplest teaching model, one event-loop thread interleaves short
+  nonblocking steps for many connections on one core.
+- This model does not restrict the whole process to one core or eliminate
+  multithreading. Real systems may run one event loop per core and use bounded
+  worker threads or processes.
+- Event loops fit large amounts of nonblocking, I/O-bound coordination.
+  CPU-heavy work and operations that may block, including synchronous disk,
+  DNS, or database calls, require genuine asynchronous APIs or bounded workers.
+- The key dividing line is whether an operation can block or monopolize the
+  event-loop thread, not merely whether it is labeled I/O.
+
+These points are learner-clarified conceptual understanding. They are not
+evidence of mastery, an independent implementation, a formal assessment, or a
+request to mark Chapter 33 done. Chapter 33 remains in progress.
+
 Introduced a single-threaded event loop, readiness APIs such as
 `select`/`poll`/`epoll`/`kqueue`, callback execution, why blocking a handler
 stalls the loop, explicit request state across asynchronous operations,

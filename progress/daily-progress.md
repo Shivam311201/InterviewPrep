@@ -1,10 +1,10 @@
 # Day-by-day progress
 
-**Reconciled:** 4 December 2026. **Active SWE unit:** Day 4; generic boxing
-exercise unanswered. **Active book unit:** OSTEP Chapter 33, paused.
-The compressed sequence is active at programming/runtime fundamentals Block 5
-(Generational GC, LOH, and managed leaks). Blocks 1–4 were learner-marked done
-as conceptual exposure without independent assessment. The complete
+**Reconciled:** 8 December 2026. **Active SWE unit:** Day 4; generic boxing
+exercise unanswered. **Active book unit:** OSTEP Chapter 33, restarted from the
+beginning. The programming/runtime pass is paused at Block 5 (Generational GC,
+LOH, and managed leaks). Blocks 1–4 were learner-marked done as conceptual
+exposure without independent assessment. The complete
 [eight-block guide](../study-plan/programming-runtime-fundamentals-interview-guide.md)
 exists; Blocks 5–8 remain unreviewed and not assessed.
 Azure AI Search is learner-marked complete as conceptual exposure. Foundations
@@ -38,8 +38,9 @@ Chapter 25 was taught and marked introduced; Chapter 26 was taught and marked
 introduced; Chapter 27 was taught and marked introduced; Chapter 28 was taught
 and marked introduced; Chapter 29 was taught and marked introduced; Chapter 30
 was taught and marked introduced; Chapter 31 was taught and marked introduced;
-Chapter 32 was taught and marked introduced; Chapter 33 was active before the
-4 December programming/runtime pass and is now paused. Additional multilevel page-table
+Chapter 32 was taught and marked introduced; Chapter 33 was paused for the
+4 December programming/runtime pass and restarted from the beginning on
+6 December. Additional multilevel page-table
 and TLB translation problems with supplied solutions were reviewed; no
 independent assessment result was produced.
 
@@ -49,9 +50,20 @@ overcomplicated Singleton synchronization: C++ function-local static
 initialization is the preferred thread-safe solution; condition variables are
 not needed merely to construct one instance.
 
+On 8 December, the learner clarified that event-driven concurrency does not
+remove per-request state. A thread model keeps the continuation in a call stack,
+locals, current instruction, and blocked thread; an event-loop model keeps it
+explicitly in connection objects, request buffers, phases, and offsets without
+a dedicated blocked thread. The benefit is lower per-waiting-connection stack
+and scheduler overhead, paid for with manual phase, partial-I/O, cleanup, and
+lifetime management. The learner also distinguished the one-thread/one-core
+teaching model from real loop-per-core and bounded-worker designs. This is
+clarified conceptual understanding, not independent assessment or completion.
+
 On 1 December, the learner switched from Azure AI Search Block 1B back to the
 OSTEP completion track. Chapter 33 was in progress at that point; it was paused
-on 4 December for the programming/runtime pass. The session record identifies
+on 4 December for the programming/runtime pass and restarted on 6 December.
+The session record identifies
 asynchronous I/O and state management as closing work, then records a fair
 producer-consumer semaphore detour and the scope of mutex/condition-variable
 monitors. The supplied concurrency examples were reviewed, not compiled or
