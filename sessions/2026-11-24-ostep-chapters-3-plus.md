@@ -964,3 +964,29 @@ The FIFO guarantee begins when a waiter acquires the internal mutex and enters
 `waitQueue`. A direct grant reserves the permit for that waiter even if the OS
 does not schedule it immediately. This prevents barging but may cause convoying.
 The semaphore must outlive all waiting callers.
+
+## Chapter 34 — Summary Dialogue on Concurrency
+
+**Status:** read/taught; learner-marked done on 9 December 2026; introduced.
+No independent implementation, formal assessment, or delayed-retention result
+exists.
+
+The lesson synthesizes Chapters 26–33 around four questions:
+
+1. What shared state or ordering constraint must be correct?
+2. Is the required property safety, liveness, or both?
+3. Which mechanism expresses the requirement most directly: mutex, condition
+   variable, semaphore, or event-driven state machine?
+4. Does the architecture need parallel CPU execution, scalable I/O waiting, or
+   a hybrid of event loops and bounded workers?
+
+The teaching distinguishes mutual exclusion from ordering, mechanism from
+policy, and data-race freedom from complete correctness. It preserves the
+remaining risks of deadlock, starvation, livelock, unfairness, hidden blocking,
+incorrect predicates, premature termination, and overload. Chapter 34 remains
+open until the learner says `done`.
+
+The learner subsequently said `done` on 9 December 2026. This closes the
+Chapter 34 teaching pass as conceptual exposure without claiming independent
+implementation, assessment, mastery, or retention. Chapter 35 is the next
+in-order unit.

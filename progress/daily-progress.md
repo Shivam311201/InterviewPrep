@@ -1,7 +1,9 @@
 # Day-by-day progress
 
-**Reconciled:** 8 December 2026. **Active SWE unit:** Day 4; generic boxing
-exercise unanswered. **Active book unit:** OSTEP Chapter 34. Chapter 33 was
+**Reconciled:** 9 December 2026. **Active SWE unit:** Day 4; generic boxing
+exercise unanswered. **Active book unit:** OSTEP Chapter 35, beginning
+persistence. Chapter 34 was learner-marked done as conceptual exposure on
+9 December; Chapter 33 was
 learner-marked done as conceptual exposure on 8 December. The
 programming/runtime pass is paused at Block 5 (Generational GC,
 LOH, and managed leaks). Blocks 1–4 were learner-marked done as conceptual
@@ -60,7 +62,10 @@ and scheduler overhead, paid for with manual phase, partial-I/O, cleanup, and
 lifetime management. The learner also distinguished the one-thread/one-core
 teaching model from real loop-per-core and bounded-worker designs. The learner then marked Chapter 33 done. This closes the
 teaching pass as conceptual exposure, not independent implementation,
-assessment, mastery, or retained knowledge. Chapter 34 is next.
+assessment, mastery, or retained knowledge. Chapter 34 subsequently synthesized
+safety, liveness, invariants, ordering, primitive selection, and thread/event
+architecture trade-offs. The learner marked it done on 9 December as conceptual
+exposure only. Chapter 35 is next.
 
 On 1 December, the learner switched from Azure AI Search Block 1B back to the
 OSTEP completion track. Chapter 33 was in progress at that point; it was paused

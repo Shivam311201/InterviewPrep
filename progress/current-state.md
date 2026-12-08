@@ -133,8 +133,12 @@ missing Blocks 2–6 artifacts explicitly preserved. On 6 December, the sequence
 returned to OSTEP Chapter 33 for a from-the-beginning restart.
 
 OSTEP Chapter 33 is learner-marked complete as conceptual exposure. Chapter 34
-is active. Close Chapter 34 before treating Chapter 35 as the next in-order
-chapter; the persistence plan does not silently skip or complete it.
+was learner-marked done as conceptual exposure on 9 December 2026. Its
+synthesis lesson separates safety from liveness,
+mutual exclusion from ordering, primitives from policies, and thread-based from
+event-driven architectures. Chapter 35 is now active and begins the persistence
+section. No concurrency implementation, assessment, or retention evidence was
+created by completing Chapter 34.
 
 ### SWE Day 4, generics
 
@@ -177,7 +181,8 @@ completed detailed revisit. The learner separately reported Chapters 11–12
 complete without a recorded lesson or assessment. OSTEP Chapter 33,
 *Event-based Concurrency*, was restarted from the beginning on 6 December 2026
 and learner-marked done as conceptual exposure on 8 December 2026. Continue
-with Chapters 34–50 in order, then resume *The Little Book of
+with Chapter 35 and then Chapters 36–50 in order; Chapter 34 was learner-marked
+done as conceptual exposure on 9 December 2026. Then resume *The Little Book of
 Semaphores* Chapter 3 at mutex/multiplex; signaling and rendezvous were already
 taught.
 
@@ -211,7 +216,7 @@ recall instead of restarting their entire assessment.
   artifacts are not verified. Close these in the Day 6 consolidation checkpoint.
 - **Day 4 remaining:** boxing answer, CLR generic behavior, delegates, events,
   exceptions, collections, LINQ/iteration, component implementation/tests, assessment.
-- **OS books:** OSTEP 1–33 and Semaphores 1–2 are introduced only; OSTEP 34 is
+- **OS books:** OSTEP 1–34 and Semaphores 1–2 are introduced only; OSTEP 35 is
   active. The Chapter 33 event-loop lesson has follow-ups on multithreaded and level-based
   BFS web crawlers, worker termination, and thread-safe Singleton initialization.
   Finish OSTEP first. Additional multilevel page-table and TLB

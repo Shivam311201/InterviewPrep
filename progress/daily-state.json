@@ -22,7 +22,7 @@
   "compressed_study_sequence": {
     "status": "in_progress",
     "active_item": "OSTEP completion track",
-    "active_block": "Chapter 34 - Summary Dialogue on Concurrency",
+    "active_block": "Chapter 35 - A Dialogue on Persistence",
     "total_minutes": 720,
     "order": [
       {
@@ -80,10 +80,10 @@
     "sequence": "Finish OSTEP Chapters 1-50 in order, then resume Little Book of Semaphores from Chapter 3.",
     "assessment_mode": "Include quizzes with answers; learner signals chapter completion by saying done.",
     "active_book": "OSTEP-0.90",
-    "next_chapter": "34",
-    "next_topic": "Begin Chapter 34 - synthesize concurrency mechanisms, correctness, and design trade-offs",
-    "current_status": "chapter_33_completed_conceptual_exposure_chapter_34_next",
-    "following_unit": "OSTEP-0.90 Chapter 35 - A Dialogue on Persistence",
+    "next_chapter": "35",
+    "next_topic": "Begin Chapter 35 - persistence motivation and the transition from volatile memory to durable storage",
+    "current_status": "chapter_34_completed_conceptual_exposure_chapter_35_next",
+    "following_unit": "OSTEP-0.90 Chapter 36 - I/O Devices",
     "paused_unit": "Semaphores-2.2.2 Chapter 3 - resume at mutex and multiplex",
     "evidence": "sessions/2026-11-24-ostep-chapters-3-plus.md",
     "completed_reading": [
@@ -262,6 +262,11 @@
       {
         "book": "OSTEP-0.90",
         "chapter": "33",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "34",
         "status": "introduced"
       }
     ]
