@@ -22,7 +22,7 @@
   "compressed_study_sequence": {
     "status": "in_progress",
     "active_item": "OSTEP completion track",
-    "active_block": "Chapter 35 - A Dialogue on Persistence",
+    "active_block": "Chapter 36 - I/O Devices",
     "total_minutes": 720,
     "order": [
       {
@@ -80,10 +80,10 @@
     "sequence": "Finish OSTEP Chapters 1-50 in order, then resume Little Book of Semaphores from Chapter 3.",
     "assessment_mode": "Include quizzes with answers; learner signals chapter completion by saying done.",
     "active_book": "OSTEP-0.90",
-    "next_chapter": "35",
-    "next_topic": "Continue Chapter 35 - persistence guarantees, storage hierarchy, failure model, and the OS abstraction path",
-    "current_status": "chapter_35_in_progress_conceptual_exposure_not_assessed",
-    "following_unit": "OSTEP-0.90 Chapter 36 - I/O Devices",
+    "next_chapter": "36",
+    "next_topic": "Begin Chapter 36 - device communication, interrupts, DMA, and driver abstraction boundaries",
+    "current_status": "chapter_35_completed_conceptual_exposure_chapter_36_next",
+    "following_unit": "OSTEP-0.90 Chapter 37 - Hard Disk Drives",
     "paused_unit": "Semaphores-2.2.2 Chapter 3 - resume at mutex and multiplex",
     "evidence": "sessions/2026-11-24-ostep-chapters-3-plus.md",
     "completed_reading": [
@@ -267,6 +267,11 @@
       {
         "book": "OSTEP-0.90",
         "chapter": "34",
+        "status": "introduced"
+      },
+      {
+        "book": "OSTEP-0.90",
+        "chapter": "35",
         "status": "introduced"
       }
     ]

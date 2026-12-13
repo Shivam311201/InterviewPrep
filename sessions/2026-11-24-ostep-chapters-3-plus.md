@@ -993,7 +993,7 @@ in-order unit.
 
 ## Chapter 35 — A Dialogue on Persistence
 
-**Status:** in progress; conceptual introduction started on 9 December 2026.
+**Status:** read/taught; learner-marked done on 13 December 2026; introduced.
 No independent implementation, formal assessment, or delayed-retention result
 exists.
 
@@ -1004,5 +1004,16 @@ Chapters 36–45: device communication, disks, RAID, files/directories, file-sys
 implementation, placement, crash consistency, log structuring, and integrity.
 The teaching uses an explicit failure model: ordinary process termination,
 power loss, torn or reordered writes, device failure, and broader correlated
-failures require different guarantees. Chapter 35 remains open until the
-learner says `done`.
+failures require different guarantees. The learner subsequently said `done` on
+13 December 2026, closing Chapter 35 as conceptual exposure only.
+
+## Chapter 36 — I/O Devices
+
+**Status:** in progress; conceptual lesson started on 13 December 2026. No
+independent implementation, formal assessment, or delayed-retention result
+exists.
+
+Chapter 36 begins device-facing persistence mechanics: command protocol
+boundaries, programmed I/O versus interrupt-driven completion, DMA data movement
+to reduce CPU copy overhead, and the role of drivers in normalizing device
+differences for higher OS layers.
