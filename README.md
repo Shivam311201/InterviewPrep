@@ -17,6 +17,7 @@ Structured preparation notes, quizzes, assessments, revision queue, and scorecar
 
 ## Current learning record
 - `notes/csharp-oop/memory-and-gc.md` — detailed notes on C# references, stack/heap, reachability, GC roots, disposal, and generational GC.
+- `notes/system-design/lld-patterns-reference.md` — learner-reported LLD pattern taxonomy and source link for pattern-selection revision.
 - `assessments/quizzes/memory-gc-quiz.md` — quiz prompts, user's answers, correct answers, and explanations.
 - `session-log.md` — lesson question log, user questions, assistant questions, corrections, and topic checklist.
 - `progress/scorecard.md` — provisional topic mastery scores and revision queue.

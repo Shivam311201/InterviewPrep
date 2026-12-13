@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-08",
+  "updated_on": "2026-12-13",
   "timezone": "+05:30",
   "baseline_commit": "864ce0e9b2298f92ee803111e1518a43f891242f",
   "source_chat": "https://chatgpt.com/share/6ae715c6-f104-83ee-ab7a-34752f6464fd",
@@ -76,13 +76,13 @@
     "source_message": "cli-2026-11-01-generics-follow-up"
   },
   "book_track": {
-    "updated_on": "2026-12-08",
+    "updated_on": "2026-12-13",
     "sequence": "Finish OSTEP Chapters 1-50 in order, then resume Little Book of Semaphores from Chapter 3.",
     "assessment_mode": "Include quizzes with answers; learner signals chapter completion by saying done.",
     "active_book": "OSTEP-0.90",
     "next_chapter": "35",
-    "next_topic": "Begin Chapter 35 - persistence motivation and the transition from volatile memory to durable storage",
-    "current_status": "chapter_34_completed_conceptual_exposure_chapter_35_next",
+    "next_topic": "Continue Chapter 35 - persistence guarantees, storage hierarchy, failure model, and the OS abstraction path",
+    "current_status": "chapter_35_in_progress_conceptual_exposure_not_assessed",
     "following_unit": "OSTEP-0.90 Chapter 36 - I/O Devices",
     "paused_unit": "Semaphores-2.2.2 Chapter 3 - resume at mutex and multiplex",
     "evidence": "sessions/2026-11-24-ostep-chapters-3-plus.md",

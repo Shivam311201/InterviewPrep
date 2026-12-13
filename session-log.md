@@ -90,6 +90,20 @@ scheduling calculations and response-time equations; these were not an
 independent assessment. Semaphores Chapter 3 will later resume at mutex/multiplex. The 112-day
 SWE schedule remains on Day 4.
 
+### Off-track LLD pattern reference — 13 December 2026
+
+The learner requested a side-track repository update to capture a commonly used
+LLD pattern strategy map and a source link. The note was added at:
+
+- [LLD pattern strategy reference](notes/system-design/lld-patterns-reference.md)
+
+Source link recorded in that note:
+
+- https://codewitharyan.com/system-design/low-level-design
+
+This update is a conceptual revision artifact only. It is not treated as
+independent implementation evidence, a scored assessment, or mastery.
+
 This is a structured record of the lesson's questions, follow-ups, corrections, and concepts. Quiz questions are recorded in `assessments/quizzes/memory-gc-quiz.md`; topic notes are in `notes/csharp-oop/memory-and-gc.md`.
 
 > Transcript fidelity note: Questions and answers that are available verbatim in the conversation are preserved as closely as possible. One earlier long user-pasted Java GC-roots explanation is represented by its subject and the discussion points, rather than reconstructed as a verbatim quote.

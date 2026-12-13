@@ -1,8 +1,8 @@
 # Day-by-day progress
 
 **Reconciled:** 9 December 2026. **Active SWE unit:** Day 4; generic boxing
-exercise unanswered. **Active book unit:** OSTEP Chapter 35, beginning
-persistence. Chapter 34 was learner-marked done as conceptual exposure on
+exercise unanswered. **Active book unit:** OSTEP Chapter 35, persistence
+introduction, in progress. Chapter 34 was learner-marked done as conceptual exposure on
 9 December; Chapter 33 was
 learner-marked done as conceptual exposure on 8 December. The
 programming/runtime pass is paused at Block 5 (Generational GC,
@@ -13,6 +13,12 @@ exists; Blocks 5–8 remain unreviewed and not assessed.
 Azure AI Search is learner-marked complete as conceptual exposure. Foundations
 and Block 1B have detailed evidence; the planned Blocks 2–6 artifacts were not
 produced.
+
+On 13 December 2026, an off-track LLD revision artifact was added to capture a
+learner-reported pattern strategy map with source link:
+`notes/system-design/lld-patterns-reference.md`. This records conceptual
+revision input only and does not change implementation, assessment, or mastery
+status.
 
 Study days are curriculum positions, not calendar dates. All 112 positions are
 listed; every seventh day is rest/light recall. Future rows are not started even

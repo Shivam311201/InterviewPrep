@@ -990,3 +990,19 @@ The learner subsequently said `done` on 9 December 2026. This closes the
 Chapter 34 teaching pass as conceptual exposure without claiming independent
 implementation, assessment, mastery, or retention. Chapter 35 is the next
 in-order unit.
+
+## Chapter 35 — A Dialogue on Persistence
+
+**Status:** in progress; conceptual introduction started on 9 December 2026.
+No independent implementation, formal assessment, or delayed-retention result
+exists.
+
+The lesson introduces persistence as survival of data beyond process exit,
+reboot, and loss of volatile memory. It separates persistence from mere object
+lifetime and from replication, then previews the mechanism chain developed in
+Chapters 36–45: device communication, disks, RAID, files/directories, file-system
+implementation, placement, crash consistency, log structuring, and integrity.
+The teaching uses an explicit failure model: ordinary process termination,
+power loss, torn or reordered writes, device failure, and broader correlated
+failures require different guarantees. Chapter 35 remains open until the
+learner says `done`.

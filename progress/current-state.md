@@ -136,9 +136,18 @@ OSTEP Chapter 33 is learner-marked complete as conceptual exposure. Chapter 34
 was learner-marked done as conceptual exposure on 9 December 2026. Its
 synthesis lesson separates safety from liveness,
 mutual exclusion from ordering, primitives from policies, and thread-based from
-event-driven architectures. Chapter 35 is now active and begins the persistence
-section. No concurrency implementation, assessment, or retention evidence was
-created by completing Chapter 34.
+event-driven architectures. Chapter 35 is now active and in progress, beginning
+the persistence section with volatility versus durability, the storage
+hierarchy, failure assumptions, and the OS abstractions that turn devices into
+files and directories. No concurrency implementation, assessment, or retention
+evidence was created by completing Chapter 34.
+
+On 13 December 2026, the learner requested an off-track check-in to record an
+LLD pattern strategy map (creational, behavioral, structural) with source link
+evidence from CodeWithAryan. The reference was saved in
+`notes/system-design/lld-patterns-reference.md`. This is a revision artifact
+only; no independent implementation, timed assessment, or mastery claim was
+added from this note.
 
 ### SWE Day 4, generics
 
