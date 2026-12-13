@@ -1009,11 +1009,23 @@ failures require different guarantees. The learner subsequently said `done` on
 
 ## Chapter 36 — I/O Devices
 
-**Status:** in progress; conceptual lesson started on 13 December 2026. No
-independent implementation, formal assessment, or delayed-retention result
+**Status:** read/taught; learner-marked done on 13 December 2026; introduced.
+No independent implementation, formal assessment, or delayed-retention result
 exists.
 
 Chapter 36 begins device-facing persistence mechanics: command protocol
 boundaries, programmed I/O versus interrupt-driven completion, DMA data movement
 to reduce CPU copy overhead, and the role of drivers in normalizing device
-differences for higher OS layers.
+differences for higher OS layers. The learner subsequently said `done` on
+13 December 2026, closing Chapter 36 as conceptual exposure only.
+
+## Chapter 37 — Hard Disk Drives
+
+**Status:** in progress; conceptual lesson started on 13 December 2026. No
+independent implementation, formal assessment, or delayed-retention result
+exists.
+
+Chapter 37 begins physical disk performance mechanics: tracks/sectors/cylinders
+as a mental model, seek plus rotational plus transfer latency composition,
+workload locality effects, and scheduling trade-offs that motivate policies
+such as SSTF and SCAN-family approaches.

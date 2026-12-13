@@ -139,9 +139,11 @@ mutual exclusion from ordering, primitives from policies, and thread-based from
 event-driven architectures. Chapter 35 was learner-marked done as conceptual
 exposure on 13 December 2026 after the persistence-introduction lesson
 (durability framing, failure models, write buffering/ordering risks, and
-replication-versus-backup boundaries). Chapter 36 is now active. No independent
-implementation, assessment, or retention evidence was created by completing
-Chapter 35.
+replication-versus-backup boundaries). Chapter 36 was then learner-marked done
+as conceptual exposure on 13 December 2026 after the I/O-device mechanism
+lesson (driver boundaries, interrupts, DMA, and control/data-path trade-offs).
+Chapter 37 is now active. No independent implementation, assessment, or
+retention evidence was created by completing Chapters 35–36.
 
 On 13 December 2026, the learner requested an off-track check-in to record an
 LLD pattern strategy map (creational, behavioral, structural) with source link
@@ -191,8 +193,8 @@ completed detailed revisit. The learner separately reported Chapters 11–12
 complete without a recorded lesson or assessment. OSTEP Chapter 33,
 *Event-based Concurrency*, was restarted from the beginning on 6 December 2026
 and learner-marked done as conceptual exposure on 8 December 2026. Continue
-with Chapter 36 and then Chapters 37–50 in order; Chapter 34 was learner-marked
-done as conceptual exposure on 9 December 2026 and Chapter 35 on 13 December
+with Chapter 37 and then Chapters 38–50 in order; Chapter 34 was learner-marked
+done as conceptual exposure on 9 December 2026 and Chapters 35–36 on 13 December
 2026. Then resume *The Little Book of
 Semaphores* Chapter 3 at mutex/multiplex; signaling and rendezvous were already
 taught.
@@ -227,7 +229,7 @@ recall instead of restarting their entire assessment.
   artifacts are not verified. Close these in the Day 6 consolidation checkpoint.
 - **Day 4 remaining:** boxing answer, CLR generic behavior, delegates, events,
   exceptions, collections, LINQ/iteration, component implementation/tests, assessment.
-- **OS books:** OSTEP 1–35 and Semaphores 1–2 are introduced only; OSTEP 36 is
+- **OS books:** OSTEP 1–36 and Semaphores 1–2 are introduced only; OSTEP 37 is
   active. The Chapter 33 event-loop lesson has follow-ups on multithreaded and level-based
   BFS web crawlers, worker termination, and thread-safe Singleton initialization.
   Finish OSTEP first. Additional multilevel page-table and TLB

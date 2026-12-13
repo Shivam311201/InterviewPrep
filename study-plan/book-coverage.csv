@@ -34,7 +34,7 @@ OS32,OSTEP-0.90,32,Atomicity order and deadlock bug classes,32;107,core,OS,intro
 OS33,OSTEP-0.90,33,Event loops select poll blocking calls and async state,23;33;66,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
 OS34,OSTEP-0.90,34,Concurrency synthesis,34,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
 OS35,OSTEP-0.90,35,Persistence framing,33,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
-OS36,OSTEP-0.90,36,Device protocols interrupts DMA drivers and historical IDE,33,core,OS,planned,
+OS36,OSTEP-0.90,36,Device protocols interrupts DMA drivers and historical IDE,33,core,OS,introduced,sessions/2026-11-24-ostep-chapters-3-plus.md
 OS37,OSTEP-0.90,37,Disk geometry latency calculations and scheduling,33;38,core,OS,planned,
 OS38,OSTEP-0.90,38,RAID striping mirroring parity and fault assumptions,38;85,core,OS,planned,
 OS39,OSTEP-0.90,39,File directory handles seek flush rename links and mounting,33,core,OS,planned,
